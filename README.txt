@@ -1,0 +1,1 @@
+許諾済みの店頭写真を指定ファイル名で保存してください。shops.json の photoLicense に利用許諾、photoCredit に撮影者、photoSource に出典を登録すると表示されます。

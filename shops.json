@@ -2,7 +2,7 @@
   {
     "station": "大阪",
     "name": "七津屋 大阪駅前第2ビル店",
-    "genre": "ジャンル未確認",
+    "genre": "おでん",
     "distance": "未確認",
     "drink": "角ハイ",
     "drinkPrice": 280,
@@ -29,7 +29,7 @@
   {
     "station": "大阪",
     "name": "大衆呑処 サカグラ 本店",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -56,7 +56,7 @@
   {
     "station": "大阪",
     "name": "となりのジャックとマチルダ ルクア大阪店",
-    "genre": "立ち飲み",
+    "genre": "一品料理",
     "distance": "約1分",
     "drink": null,
     "drinkPrice": null,
@@ -83,7 +83,7 @@
   {
     "station": "福島",
     "name": "焼きとん 大森商店",
-    "genre": "串焼き・立ち飲み",
+    "genre": "焼きとん",
     "distance": "約2分",
     "drink": "ブラックニッカハイボール",
     "drinkPrice": 438,
@@ -110,7 +110,7 @@
   {
     "station": "福島",
     "name": "福島酒場",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -137,7 +137,7 @@
   {
     "station": "福島",
     "name": "立って呑む所 しゃべろば",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -164,7 +164,7 @@
   {
     "station": "野田",
     "name": "満マル JR野田店",
-    "genre": "ジャンル未確認",
+    "genre": "寿司・串カツ",
     "distance": "約1分",
     "drink": "レモンチューハイ",
     "drinkPrice": 290,
@@ -191,7 +191,7 @@
   {
     "station": "野田",
     "name": "はせ川",
-    "genre": "海鮮・居酒屋",
+    "genre": "海鮮料理",
     "distance": "約4分",
     "drink": null,
     "drinkPrice": null,
@@ -218,7 +218,7 @@
   {
     "station": "野田",
     "name": "焼き鳥とおつまみ 佐藤",
-    "genre": "ジャンル未確認",
+    "genre": "焼き鳥",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -245,7 +245,7 @@
   {
     "station": "西九条",
     "name": "満マル 西九条店",
-    "genre": "ジャンル未確認",
+    "genre": "寿司・串カツ",
     "distance": "約1分",
     "drink": null,
     "drinkPrice": null,
@@ -272,7 +272,7 @@
   {
     "station": "西九条",
     "name": "しんちゃん 西九条店",
-    "genre": "ジャンル未確認",
+    "genre": "餃子・煮込み",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -299,7 +299,7 @@
   {
     "station": "西九条",
     "name": "すしやコトブキ 西九条店",
-    "genre": "ジャンル未確認",
+    "genre": "寿司",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -326,7 +326,7 @@
   {
     "station": "弁天町",
     "name": "立呑み酒場 え",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -353,7 +353,7 @@
   {
     "station": "弁天町",
     "name": "たんぽぽ",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -380,7 +380,7 @@
   {
     "station": "弁天町",
     "name": "伊勢屋 弁天町店",
-    "genre": "ジャンル未確認",
+    "genre": "海鮮料理",
     "distance": "約2分",
     "drink": null,
     "drinkPrice": null,
@@ -407,7 +407,7 @@
   {
     "station": "大正",
     "name": "ミッチィー",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -434,7 +434,7 @@
   {
     "station": "大正",
     "name": "みのりや",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -461,7 +461,7 @@
   {
     "station": "大正",
     "name": "海鮮屋台おくまん 大正店",
-    "genre": "居酒屋・海鮮",
+    "genre": "海鮮料理",
     "distance": "約1分",
     "drink": "キリン一番搾り生 小",
     "drinkPrice": 352,
@@ -488,7 +488,7 @@
   {
     "station": "芦原橋",
     "name": "立呑 岳",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -515,7 +515,7 @@
   {
     "station": "芦原橋",
     "name": "台所 ねづく",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -542,7 +542,7 @@
   {
     "station": "芦原橋",
     "name": "鉄板居酒屋 へらちょんぺ",
-    "genre": "居酒屋",
+    "genre": "鉄板焼き",
     "distance": "約4分",
     "drink": null,
     "drinkPrice": null,
@@ -569,7 +569,7 @@
   {
     "station": "今宮",
     "name": "酒と肴と串カツ 元ちゃん",
-    "genre": "串カツ・居酒屋",
+    "genre": "串カツ",
     "distance": "約4分",
     "drink": null,
     "drinkPrice": null,
@@ -596,7 +596,7 @@
   {
     "station": "今宮",
     "name": "よしのや酒店",
-    "genre": "立ち飲み",
+    "genre": "一品料理",
     "distance": "約5分",
     "drink": "缶カクテル",
     "drinkPrice": 200,
@@ -623,7 +623,7 @@
   {
     "station": "今宮",
     "name": "たこ焼き居酒屋バンビ",
-    "genre": "ジャンル未確認",
+    "genre": "たこ焼き",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -650,7 +650,7 @@
   {
     "station": "新今宮",
     "name": "岩田屋酒店",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -677,7 +677,7 @@
   {
     "station": "新今宮",
     "name": "やまと屋 3号店",
-    "genre": "ジャンル未確認",
+    "genre": "串カツ",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -704,7 +704,7 @@
   {
     "station": "新今宮",
     "name": "のんきや",
-    "genre": "ジャンル未確認",
+    "genre": "おでん",
     "distance": "約5分",
     "drink": null,
     "drinkPrice": null,
@@ -731,7 +731,7 @@
   {
     "station": "天王寺",
     "name": "七津屋 ViaあべのWalk店",
-    "genre": "ジャンル未確認",
+    "genre": "おでん",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -758,7 +758,7 @@
   {
     "station": "天王寺",
     "name": "立ち呑み 庶民 あべのアポロビル店",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -785,7 +785,7 @@
   {
     "station": "天王寺",
     "name": "さかとけ キューズ",
-    "genre": "ジャンル未確認",
+    "genre": "海鮮料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -812,7 +812,7 @@
   {
     "station": "寺田町",
     "name": "立ち呑み処 寺田屋",
-    "genre": "ジャンル未確認",
+    "genre": "焼肉",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -839,7 +839,7 @@
   {
     "station": "寺田町",
     "name": "まぐろ問屋",
-    "genre": "立ち飲み・海鮮",
+    "genre": "まぐろ料理",
     "distance": "約6分",
     "drink": null,
     "drinkPrice": null,
@@ -866,7 +866,7 @@
   {
     "station": "寺田町",
     "name": "ヒダリマキ",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -893,7 +893,7 @@
   {
     "station": "桃谷",
     "name": "近江屋今津酒店",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -920,7 +920,7 @@
   {
     "station": "桃谷",
     "name": "桃谷温酒場",
-    "genre": "立ち飲み",
+    "genre": "一品料理",
     "distance": "約1分",
     "drink": null,
     "drinkPrice": null,
@@ -947,7 +947,7 @@
   {
     "station": "桃谷",
     "name": "串かつ うおてる 桃谷店",
-    "genre": "ジャンル未確認",
+    "genre": "串カツ",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -974,7 +974,7 @@
   {
     "station": "鶴橋",
     "name": "スタンドはじめ",
-    "genre": "ジャンル未確認",
+    "genre": "串カツ",
     "distance": "約2分",
     "drink": "生ビール",
     "drinkPrice": 330,
@@ -1001,7 +1001,7 @@
   {
     "station": "鶴橋",
     "name": "餃子のかっちゃん 鶴橋店",
-    "genre": "ジャンル未確認",
+    "genre": "餃子",
     "distance": "未確認",
     "drink": "ジムビームハイボール",
     "drinkPrice": 109,
@@ -1028,7 +1028,7 @@
   {
     "station": "鶴橋",
     "name": "屋台居酒屋 大阪 満マル 鶴橋駅前店",
-    "genre": "ジャンル未確認",
+    "genre": "寿司・串カツ",
     "distance": "約1分",
     "drink": null,
     "drinkPrice": null,
@@ -1055,7 +1055,7 @@
   {
     "station": "玉造",
     "name": "大衆酒場 タムヤ",
-    "genre": "居酒屋・洋食",
+    "genre": "洋食",
     "distance": "約2分",
     "drink": null,
     "drinkPrice": null,
@@ -1082,7 +1082,7 @@
   {
     "station": "玉造",
     "name": "立吞み処 二代目あかり",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -1109,7 +1109,7 @@
   {
     "station": "玉造",
     "name": "新食堂ぼん",
-    "genre": "居酒屋・ビストロ",
+    "genre": "洋食",
     "distance": "約2分",
     "drink": null,
     "drinkPrice": null,
@@ -1136,7 +1136,7 @@
   {
     "station": "森ノ宮",
     "name": "岡室商店",
-    "genre": "角打ち・居酒屋",
+    "genre": "一品料理",
     "distance": "約1分",
     "drink": null,
     "drinkPrice": null,
@@ -1163,7 +1163,7 @@
   {
     "station": "森ノ宮",
     "name": "酒と料理 ゆぶね",
-    "genre": "居酒屋",
+    "genre": "一品料理",
     "distance": "約5分",
     "drink": null,
     "drinkPrice": null,
@@ -1190,7 +1190,7 @@
   {
     "station": "森ノ宮",
     "name": "炭火焼鳥 たけ藏",
-    "genre": "焼き鳥・居酒屋",
+    "genre": "焼き鳥",
     "distance": "約1分",
     "drink": null,
     "drinkPrice": null,
@@ -1244,7 +1244,7 @@
   {
     "station": "大阪城公園",
     "name": "名代 千房 JO-TERRACE OSAKA店",
-    "genre": "ジャンル未確認",
+    "genre": "お好み焼き",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -1271,7 +1271,7 @@
   {
     "station": "大阪城公園",
     "name": "goodspoon ジョーテラス大阪店",
-    "genre": "イタリアン・居酒屋",
+    "genre": "イタリア料理",
     "distance": "約1分",
     "drink": null,
     "drinkPrice": null,
@@ -1298,7 +1298,7 @@
   {
     "station": "京橋",
     "name": "立ち呑み 庶民 京橋店",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": "麦焼酎（かのか）",
     "drinkPrice": 200,
@@ -1325,7 +1325,7 @@
   {
     "station": "京橋",
     "name": "立ち呑み処 七津屋 京橋店",
-    "genre": "ジャンル未確認",
+    "genre": "おでん",
     "distance": "約3分",
     "drink": null,
     "drinkPrice": null,
@@ -1352,7 +1352,7 @@
   {
     "station": "京橋",
     "name": "立ち飲み いなせや 京橋店",
-    "genre": "ジャンル未確認",
+    "genre": "一品料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -1379,7 +1379,7 @@
   {
     "station": "桜ノ宮",
     "name": "中華料理 大王",
-    "genre": "ジャンル未確認",
+    "genre": "中華料理",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -1406,7 +1406,7 @@
   {
     "station": "桜ノ宮",
     "name": "炭焼き 鶏昇",
-    "genre": "焼き鳥・居酒屋",
+    "genre": "焼き鳥",
     "distance": "約7分",
     "drink": null,
     "drinkPrice": null,
@@ -1433,7 +1433,7 @@
   {
     "station": "桜ノ宮",
     "name": "食事飲処 菜",
-    "genre": "居酒屋",
+    "genre": "一品料理",
     "distance": "約5分",
     "drink": null,
     "drinkPrice": null,
@@ -1460,7 +1460,7 @@
   {
     "station": "天満",
     "name": "もつ焼き独歩 天満店",
-    "genre": "ジャンル未確認",
+    "genre": "もつ焼き",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -1487,7 +1487,7 @@
   {
     "station": "天満",
     "name": "中トロと豚足",
-    "genre": "ジャンル未確認",
+    "genre": "まぐろ・豚足",
     "distance": "未確認",
     "drink": null,
     "drinkPrice": null,
@@ -1514,7 +1514,7 @@
   {
     "station": "天満",
     "name": "天満産直市場",
-    "genre": "ジャンル未確認",
+    "genre": "海鮮料理",
     "distance": "未確認",
     "drink": "ハイボール",
     "drinkPrice": 328,

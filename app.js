@@ -34,13 +34,18 @@ function render(){
  const subtotal=typeof x.drinkPrice==="number"&&typeof x.foodPrice==="number"?x.drinkPrice+x.foodPrice:null;
  const total=subtotal!==null&&typeof x.fee==="number"?subtotal+x.fee:null;
  const link=(url,label)=>/^https:\/\//.test(url||"")?`<a href="${esc(url)}" target="_blank" rel="noopener">${label} ↗</a>`:"";
+ const known=v=>typeof v==="string" && v.trim() && !/未確認|未確定|調査中|要確認|未取得/.test(v);
+ const numeric=v=>typeof v==="number" && Number.isFinite(v);
+ const rows=[known(x.drink)&&numeric(x.drinkPrice)?`<li>お酒：${esc(x.drink)} ${yen(x.drinkPrice)}</li>`:"",known(x.food)&&numeric(x.foodPrice)?`<li>料理：${esc(x.food)} ${yen(x.foodPrice)}</li>`:"",numeric(x.fee)?`<li>席料：${yen(x.fee)}</li>`:"",total!==null?`<li>合計：${yen(total)}</li>`:"",known(x.group)?`<li>座席：${esc(x.group)}</li>`:""].filter(Boolean).join("");
+ const meta=[subtotal!==null?`<span>1杯1品：${yen(subtotal)}（席料を含まない参考額）</span>`:"",known(x.distance)?`<span>徒歩：${esc(x.distance)}</span>`:""].filter(Boolean).join("");
+ const photo=/^photos\/shop-\d{3}\.jpg$/.test(x.photoPath||"") && x.photoLicense;
  return `<article class="shop-card">
- <div class="card-top"><span class="station-tag">${x.station}駅</span><button class="fav ${fav?"on":""}" data-fav="${esc(x.name)}" aria-label="お気に入り">${fav?"♥":"♡"}</button></div>
- <div class="store-photo"><div class="photo-placeholder"><span>店頭写真 準備中</span><a href="${esc(x.photoSearch)}" target="_blank" rel="noopener">外観写真を探す ↗</a></div>${/^photos\/shop-\d{3}\.jpg$/.test(x.photoPath||"") && x.photoLicense ? `<img loading="lazy" src="${esc(x.photoPath)}" alt="${esc(x.name)}の店頭" onload="this.parentElement.classList.add('has-photo')" onerror="this.remove()">` : ""}</div>${x.photoCredit ? `<small class="photo-credit">写真：${esc(x.photoCredit)} ${link(x.photoSource,"出典")}</small>` : ""}
- <div class="card-body"><div class="genre">${x.genre}</div><h3>${esc(x.name)}</h3><p>${esc(x.desc)}</p>
- <div class="meta"><span>1杯1品：${yen(subtotal)}（席料別）</span><span>徒歩：${esc(x.distance||"未確認")}</span></div>
- <div class="menu-info"><b>安価な注文候補（最安保証なし）</b><ul><li>お酒：${esc(x.drink||"未確認")} ${yen(x.drinkPrice)}</li><li>料理：${esc(x.food||"未確認")} ${yen(x.foodPrice)}</li><li>席料：${yen(x.fee)}</li><li>合計：${yen(total)}</li><li>4人利用：${esc(x.group||"未確認")}</li></ul><small>条件判定：未確定。${esc(x.priceScope||"")}</small></div>
- <div class="card-actions"><a href="${map}" target="_blank" rel="noopener">MAP ↗</a><a href="${search}" target="_blank" rel="noopener">店舗情報 ↗</a>${source}${link(x.priceSource,"価格出典")}${link(x.walkSource,"徒歩出典")}</div>
+ <div class="card-top"><span class="station-tag">${esc(x.station)}駅</span><button class="fav ${fav?"on":""}" data-fav="${esc(x.name)}" aria-label="お気に入り">${fav?"♥":"♡"}</button></div>
+ ${photo?`<div class="store-photo" hidden><img loading="lazy" src="${esc(x.photoPath)}" alt="${esc(x.name)}の店頭" onload="this.parentElement.hidden=false;this.parentElement.classList.add('has-photo')" onerror="this.parentElement.remove()"></div>`:""}
+ <div class="card-body"><div class="genre">${esc(x.genre)}</div><h3>${esc(x.name)}</h3>
+ ${meta?`<div class="meta">${meta}</div>`:""}
+ ${rows?`<div class="menu-info"><b>注文・利用情報</b><ul>${rows}</ul></div>`:""}
+ <div class="card-actions"><a href="${map}" target="_blank" rel="noopener">MAP ↗</a><a href="${search}" target="_blank" rel="noopener">店舗情報 ↗</a>${source}${link(x.priceSource,"価格出典")}${link(x.walkSource,"徒歩出典")}${link(x.photoSearch,"外観写真")}${photo&&x.photoCredit?`<small>写真：${esc(x.photoCredit)} ${link(x.photoSource,"出典")}</small>`:""}</div>
  </div></article>`;
  }).join("") || `<div class="empty">条件に合うお店がありません。検索条件を変更してください。</div>`;
 }
