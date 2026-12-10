@@ -4,3 +4,12 @@
 .menu-info{font-size:.82rem;line-height:1.6;margin:12px 0;overflow-wrap:anywhere}.menu-info ul{padding-left:1.2em;margin:4px 0}.card-actions{flex-wrap:wrap}
 
 .store-photo{position:relative;aspect-ratio:16/9;background:#222;overflow:hidden}.store-photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo-placeholder{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#ddd;font-size:14px}.photo-placeholder a{color:#ddd;text-decoration:underline}.has-photo .photo-placeholder{visibility:hidden}.photo-credit{display:block;padding:6px 12px;font-size:11px}
+
+/* Station roulette */
+.roulette-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,6vw,80px)}
+.wheel-wrap{position:relative;width:min(100%,460px);margin:16px auto;aspect-ratio:1;}
+#stationWheel{display:block;width:100%;height:auto;transition:transform 3.2s cubic-bezier(.12,.7,.12,1);border-radius:50%}
+.wheel-pointer{position:absolute;z-index:2;top:-9px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:13px solid transparent;border-right:13px solid transparent;border-top:28px solid #222;filter:drop-shadow(0 1px 1px white)}
+.roulette-controls{display:flex;flex-direction:column;align-items:flex-start;gap:18px}.roulette-controls h3{font-size:clamp(26px,5vw,48px);margin:0}.spin-button{border:0;background:#e85b28;color:white;font:inherit;font-weight:700;padding:16px 26px;border-radius:4px;cursor:pointer}.spin-button:disabled{opacity:.55;cursor:wait}.roulette-controls [hidden]{display:none!important}#stationSelect{font:inherit;padding:12px;border:1px solid #ccc;background:transparent;color:inherit;max-width:100%}@media(max-width:700px){.roulette-layout{grid-template-columns:1fr}.roulette-controls{align-items:center;text-align:center}.wheel-wrap{width:min(90%,380px)}}
+
+#startStation{font:inherit;padding:12px;border:1px solid #ccc;background:transparent;color:inherit;width:100%;max-width:340px}#directionChoice{border:1px solid var(--line);padding:12px;display:flex;flex-wrap:wrap;gap:12px;text-align:left}#directionChoice label{cursor:pointer;font-size:14px}#directionChoice input{accent-color:#e85b28}.route-preview{font-size:13px;line-height:1.8;color:var(--muted);overflow-wrap:anywhere;margin:0}

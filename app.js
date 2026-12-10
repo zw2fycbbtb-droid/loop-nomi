@@ -10,13 +10,13 @@ let query = "";
 let favorites = []; try { const saved = JSON.parse(localStorage.getItem("loopnomi-favs") || "[]"); if(Array.isArray(saved)) favorites=saved; } catch {}
 let onlyFavorites=false;
 const stationNav = $("#stationNav");
-const stationGrid = $("#stationGrid");
+const stationSelect = $("#stationSelect");
+stationSelect.innerHTML = ["すべて",...stations].map(s=>`<option>${esc(s)}</option>`).join("");
 const cards = $("#shopCards");
 const count = $("#resultCount");
 let genreOptions = ["すべて"];
 function renderStations(){
  stationNav.innerHTML = `<button class="station-pill active" data-station="すべて">ALL</button>` + stations.map((s,i)=>`<button class="station-pill" data-station="${s}"><small>${String(i+1).padStart(2,"0")}</small>${s}</button>`).join("");
- stationGrid.innerHTML = stations.map((s,i)=>`<button class="station-tile ${activeStation===s?"selected":""}" data-station="${s}"><span>${String(i+1).padStart(2,"0")}</span><b>${s}</b><i>STATION</i></button>`).join("");
 }
 function filtered(){
  return shops.filter(x=>(!onlyFavorites||favorites.includes(x.name)) && (activeStation==="すべて"||x.station===activeStation) &&
@@ -49,11 +49,11 @@ function render(){
  </div></article>`;
  }).join("") || `<div class="empty">条件に合うお店がありません。検索条件を変更してください。</div>`;
 }
-function setStation(s){activeStation=s;renderStations();$$("[data-station]").forEach(b=>b.classList.toggle("active",b.dataset.station===s));render();}
+function setStation(s){activeStation=s;stationSelect.value=s;renderStations();$$("[data-station]").forEach(b=>b.classList.toggle("active",b.dataset.station===s));render();}
 renderStations(); count.textContent="店舗データを読み込み中…";
-fetch("./shops.json", {cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(data=>{if(!Array.isArray(data))throw Error("invalid data");shops=data;genreOptions=["すべて",...new Set(shops.map(x=>x.genre))];$("#genreSelect").innerHTML=genreOptions.map(g=>`<option>${esc(g)}</option>`).join("");$("#shopTotal").textContent=shops.length;render();}).catch(()=>{count.textContent="読み込みエラー";cards.textContent="shops.json を読み込めません。GitHub上に4ファイルが揃っているか確認してください。";});
+fetch("./shops.json", {cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(data=>{if(!Array.isArray(data))throw Error("invalid data");shops=data;$("#spinWheel").disabled=false;genreOptions=["すべて",...new Set(shops.map(x=>x.genre))];$("#genreSelect").innerHTML=genreOptions.map(g=>`<option>${esc(g)}</option>`).join("");$("#shopTotal").textContent=shops.length;render();}).catch(()=>{count.textContent="読み込みエラー";cards.textContent="shops.json を読み込めません。GitHub上に4ファイルが揃っているか確認してください。";});
 stationNav.addEventListener("click",e=>{const b=e.target.closest("[data-station]");if(b)setStation(b.dataset.station);});
-stationGrid.addEventListener("click",e=>{const b=e.target.closest("[data-station]");if(b)setStation(b.dataset.station);});
+stationSelect.addEventListener("change",e=>setStation(e.target.value));
 $("#searchInput").addEventListener("input",e=>{query=e.target.value;render();});
 $("#genreSelect").innerHTML=genreOptions.map(g=>`<option>${g}</option>`).join("");
 $("#genreSelect").addEventListener("change",e=>{activeGenre=e.target.value;render();});
@@ -61,3 +61,17 @@ $("#shopCards").addEventListener("click",e=>{const b=e.target.closest("[data-fav
 $("#favoritesOnly").addEventListener("click",()=>{onlyFavorites=!onlyFavorites;$("#favoritesOnly").textContent=onlyFavorites?"♥ お気に入り表示中":"♡ お気に入り";render();});
 $("#resetFilters").addEventListener("click",()=>{onlyFavorites=false;$("#favoritesOnly").textContent="♡ お気に入り";activeStation="すべて";activeGenre="すべて";query="";$("#searchInput").value="";$("#genreSelect").value="すべて";setStation("すべて");});
 $("#menuToggle").addEventListener("click",()=>$("#stationNav").classList.toggle("open"));
+
+const wheel=$("#stationWheel"), ctx=wheel.getContext("2d"), spin=$("#spinWheel"), result=$("#rouletteResult"), show=$("#showWinner"), next=$("#nextStart"), start=$("#startStation"), direction=$("#directionChoice");
+start.innerHTML=stations.map(s=>`<option>${esc(s)}</option>`).join("");
+const slice=2*Math.PI/6; let rotation=0, winner=null, candidates=[];
+function route(origin,dir){return Array.from({length:6},(_,i)=>stations[(stations.indexOf(origin)+dir*(i+1)+stations.length)%stations.length]);}
+function drawWheel(){
+ const r=350,c=360; ctx.clearRect(0,0,720,720);
+ candidates.forEach((name,i)=>{const a=-Math.PI/2+i*slice-slice/2;ctx.beginPath();ctx.moveTo(c,c);ctx.arc(c,c,r,a,a+slice);ctx.closePath();ctx.fillStyle=i%2?"#f3e9da":"#e85b28";ctx.fill();ctx.strokeStyle="#fff";ctx.lineWidth=3;ctx.stroke();ctx.save();ctx.translate(c,c);ctx.rotate(a+slice/2);ctx.textAlign="right";ctx.textBaseline="middle";ctx.font="bold 29px sans-serif";ctx.fillStyle=i%2?"#29231f":"#fff";ctx.fillText(`${i+1}駅先`,r-28,-20);ctx.fillText(name,r-28,22);ctx.restore();});ctx.beginPath();ctx.arc(c,c,58,0,2*Math.PI);ctx.fillStyle="#242424";ctx.fill();ctx.fillStyle="#fff";ctx.font="bold 28px sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText("LN",c,c);
+}
+function refreshRoute(){candidates=route(start.value,Number($("input[name=direction]:checked").value));rotation=0;wheel.style.transitionDuration="0ms";wheel.style.transform="rotate(0deg)";winner=null;show.hidden=true;next.hidden=true;result.textContent="どの駅に行く？";$("#routePreview").textContent=[start.value,...candidates].join(" → ");drawWheel();}
+start.addEventListener("change",refreshRoute);direction.addEventListener("change",refreshRoute);refreshRoute();
+spin.addEventListener("click",()=>{spin.disabled=true;start.disabled=true;direction.disabled=true;show.hidden=true;next.hidden=true;result.textContent="抽選中…";const i=Math.floor(Math.random()*6);winner=candidates[i];const target=(360-i*60)%360;rotation+=360*5+((target-rotation%360+360)%360);const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;wheel.style.transitionDuration=reduced?"0ms":"3200ms";wheel.style.transform=`rotate(${rotation}deg)`;setTimeout(()=>{result.textContent=`${winner}駅！ (${i+1}駅先)`;spin.disabled=false;start.disabled=false;direction.disabled=false;show.hidden=false;next.hidden=false;onlyFavorites=false;activeGenre="すべて";query="";$("#favoritesOnly").textContent="♡ お気に入り";$("#genreSelect").value="すべて";$("#searchInput").value="";setStation(winner);},reduced?0:3250);});
+show.addEventListener("click",()=>$("#guide").scrollIntoView({behavior:"smooth"}));
+next.addEventListener("click",()=>{if(winner){start.value=winner;refreshRoute();}});
