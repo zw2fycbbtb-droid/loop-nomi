@@ -13,7 +13,7 @@ const stationNav = $("#stationNav");
 const stationGrid = $("#stationGrid");
 const cards = $("#shopCards");
 const count = $("#resultCount");
-const genreOptions = ["すべて","居酒屋","立ち飲み","焼鳥","海鮮","餃子","串かつ","中華","たこ焼き"];
+let genreOptions = ["すべて"];
 function renderStations(){
  stationNav.innerHTML = `<button class="station-pill active" data-station="すべて">ALL</button>` + stations.map((s,i)=>`<button class="station-pill" data-station="${s}"><small>${String(i+1).padStart(2,"0")}</small>${s}</button>`).join("");
  stationGrid.innerHTML = stations.map((s,i)=>`<button class="station-tile ${activeStation===s?"selected":""}" data-station="${s}"><span>${String(i+1).padStart(2,"0")}</span><b>${s}</b><i>STATION</i></button>`).join("");
@@ -30,20 +30,23 @@ function render(){
  const map=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.name+" "+x.station+"駅 大阪")}`;
  const search=`https://www.google.com/search?q=${encodeURIComponent(x.name+" "+x.station+" 営業時間")}`;
  const source = /^https:\/\//.test(x.source||"") ? `<a href="${esc(x.source)}" target="_blank" rel="noopener">情報源 ↗</a>` : "";
- const menu = x.menu?.length ? x.menu.map(m=>`<li>${esc(m.name)}：${esc(m.price||"価格未確認")}</li>`).join("") : "<li>メニュー価格未確認</li>";
+ const yen=v=>typeof v==="number"?`${v.toLocaleString("ja-JP")}円`:"未確認";
+ const subtotal=typeof x.drinkPrice==="number"&&typeof x.foodPrice==="number"?x.drinkPrice+x.foodPrice:null;
+ const total=subtotal!==null&&typeof x.fee==="number"?subtotal+x.fee:null;
+ const link=(url,label)=>/^https:\/\//.test(url||"")?`<a href="${esc(url)}" target="_blank" rel="noopener">${label} ↗</a>`:"";
  return `<article class="shop-card">
  <div class="card-top"><span class="station-tag">${x.station}駅</span><button class="fav ${fav?"on":""}" data-fav="${esc(x.name)}" aria-label="お気に入り">${fav?"♥":"♡"}</button></div>
- <div class="card-art art-${i%5}"><span>${x.station}</span><strong>${x.genre.split("・")[0]}</strong><small>OSAKA LOOP LINE / BAR GUIDE</small></div>
+ <div class="store-photo"><div class="photo-placeholder"><span>店頭写真 準備中</span><a href="${esc(x.photoSearch)}" target="_blank" rel="noopener">外観写真を探す ↗</a></div>${/^photos\/shop-\d{3}\.jpg$/.test(x.photoPath||"") && x.photoLicense ? `<img loading="lazy" src="${esc(x.photoPath)}" alt="${esc(x.name)}の店頭" onload="this.parentElement.classList.add('has-photo')" onerror="this.remove()">` : ""}</div>${x.photoCredit ? `<small class="photo-credit">写真：${esc(x.photoCredit)} ${link(x.photoSource,"出典")}</small>` : ""}
  <div class="card-body"><div class="genre">${x.genre}</div><h3>${esc(x.name)}</h3><p>${esc(x.desc)}</p>
- <div class="meta"><span>予算：${esc(x.budget||"未確認")}</span><span>徒歩：${esc(x.distance||"未確認")}</span></div>
- <div class="menu-info"><b>代表メニュー</b><ul>${menu}</ul></div>
- <div class="card-actions"><a href="${map}" target="_blank" rel="noopener">MAP ↗</a><a href="${search}" target="_blank" rel="noopener">店舗情報 ↗</a>${source}</div>
+ <div class="meta"><span>1杯1品：${yen(subtotal)}（席料別）</span><span>徒歩：${esc(x.distance||"未確認")}</span></div>
+ <div class="menu-info"><b>安価な注文候補（最安保証なし）</b><ul><li>お酒：${esc(x.drink||"未確認")} ${yen(x.drinkPrice)}</li><li>料理：${esc(x.food||"未確認")} ${yen(x.foodPrice)}</li><li>席料：${yen(x.fee)}</li><li>合計：${yen(total)}</li><li>4人利用：${esc(x.group||"未確認")}</li></ul><small>条件判定：未確定。${esc(x.priceScope||"")}</small></div>
+ <div class="card-actions"><a href="${map}" target="_blank" rel="noopener">MAP ↗</a><a href="${search}" target="_blank" rel="noopener">店舗情報 ↗</a>${source}${link(x.priceSource,"価格出典")}${link(x.walkSource,"徒歩出典")}</div>
  </div></article>`;
  }).join("") || `<div class="empty">条件に合うお店がありません。検索条件を変更してください。</div>`;
 }
 function setStation(s){activeStation=s;renderStations();$$("[data-station]").forEach(b=>b.classList.toggle("active",b.dataset.station===s));render();}
 renderStations(); count.textContent="店舗データを読み込み中…";
-fetch("./shops.json", {cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(data=>{if(!Array.isArray(data))throw Error("invalid data");shops=data;$("#shopTotal").textContent=shops.length;render();}).catch(()=>{count.textContent="読み込みエラー";cards.textContent="shops.json を読み込めません。GitHub上に4ファイルが揃っているか確認してください。";});
+fetch("./shops.json", {cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(data=>{if(!Array.isArray(data))throw Error("invalid data");shops=data;genreOptions=["すべて",...new Set(shops.map(x=>x.genre))];$("#genreSelect").innerHTML=genreOptions.map(g=>`<option>${esc(g)}</option>`).join("");$("#shopTotal").textContent=shops.length;render();}).catch(()=>{count.textContent="読み込みエラー";cards.textContent="shops.json を読み込めません。GitHub上に4ファイルが揃っているか確認してください。";});
 stationNav.addEventListener("click",e=>{const b=e.target.closest("[data-station]");if(b)setStation(b.dataset.station);});
 stationGrid.addEventListener("click",e=>{const b=e.target.closest("[data-station]");if(b)setStation(b.dataset.station);});
 $("#searchInput").addEventListener("input",e=>{query=e.target.value;render();});
