@@ -1,0 +1,14 @@
+/* LOOP NOMI lowest-menu cards. Existing style.css stays unchanged. */
+.ln-menu-coverage{font-size:12px;line-height:1.7;color:var(--muted,#666);margin:0 0 18px}
+.ln-menu-box{border-top:1px solid var(--line,#ddd);margin:16px 0 8px;padding-top:14px;font-size:13px;min-width:0}
+.ln-menu-heading{font:500 10px "DM Mono",monospace;letter-spacing:.1em;color:var(--orange,#e85b28);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:4px}
+.ln-menu-heading span{font:11px "Noto Sans JP",sans-serif;letter-spacing:0;color:var(--muted,#666)}
+.ln-menu-row{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line,#ddd)}
+.ln-menu-icon{color:#c34c17;display:grid;place-items:center}.ln-menu-icon svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ln-menu-name{min-width:0;overflow-wrap:anywhere}.ln-menu-name small{display:block;color:var(--muted,#666);font-size:10px;margin-bottom:4px}.ln-menu-name strong{font-size:13px;line-height:1.5;display:block}
+.ln-menu-price{font:500 20px "DM Mono",monospace;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ln-menu-total{margin:12px 0 0;padding:13px 12px;background:#fff1e6;color:#8b3b19;display:flex;align-items:center;justify-content:space-between;gap:8px;border-radius:4px}
+.ln-menu-total span{font-weight:700;font-size:12px}.ln-menu-total small{display:block;font-weight:400;font-size:10px;margin-top:3px}.ln-menu-total strong{font:500 25px "DM Mono",monospace;white-space:nowrap;color:#b64413}
+.ln-fee,.ln-price-note,.ln-menu-pending{font-size:11px;color:var(--muted,#666);line-height:1.65;margin:9px 0;overflow-wrap:anywhere}.ln-menu-pending{padding:8px 0}
+.ln-menu-links{display:flex;flex-wrap:wrap;gap:8px;margin:11px 0 4px}.ln-menu-links a{font-size:11px;line-height:1.4;padding:8px 10px;border:1px solid var(--line,#ddd);border-radius:3px;overflow-wrap:anywhere}.ln-menu-links a:hover{border-color:#c34c17}.ln-menu-links a:focus-visible{outline:2px solid #c34c17;outline-offset:2px}
+@media(max-width:360px){.ln-menu-row{gap:6px;grid-template-columns:24px minmax(0,1fr) auto}.ln-menu-price{font-size:18px}.ln-menu-total strong{font-size:22px}}
