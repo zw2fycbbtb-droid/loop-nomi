@@ -6,6 +6,334 @@
 <main><section class="hero"><div class="hero-copy"><p class="eyebrow">OSAKA LOOP LINE / 19 STATIONS</p><h1>一駅<em>一杯。</em></h1><p class="hero-lead">降りて、歩いて、一杯。<br>大阪環状線内でお気に入りの一軒を。</p><a class="hero-cta" href="#guide">駅からお店を探す <span>↓</span></a><div class="hero-index"><strong>19</strong><span>STATIONS</span><i></i><strong id="shopTotal">158</strong><span>SHOPS</span></div></div><div class="hero-visual"><div class="hero-photo"></div><div class="orange-line"></div><div class="vertical-label">TAKE A RIDE. FIND YOUR BAR.</div><div class="hero-stamp">OSAKA<br><b>LOOP</b><br>LINE</div></div></section>
 <section class="section roulette-section" id="roulette"><div class="section-head"><div><p class="eyebrow">01 / SPIN THE LOOP</p><h2>次の一駅は、運まかせ。</h2></div><p>現在の駅と進む方向を選び、1〜6駅先へ。</p></div><div class="roulette-layout"><div class="wheel-wrap"><div class="wheel-pointer" aria-hidden="true"></div><canvas id="stationWheel" width="720" height="720" aria-label="選択方向の1〜6駅先のルーレット"></canvas></div><div class="roulette-controls"><label for="startStation">現在いる駅</label><select id="startStation"></select><fieldset id="directionChoice"><legend>進む方向</legend><label><input type="radio" name="direction" value="1" checked> 左回り（内回り）</label><label><input type="radio" name="direction" value="-1"> 右回り（外回り）</label></fieldset><p id="routePreview" class="route-preview"></p><p class="eyebrow">NEXT STATION</p><h3 id="rouletteResult" aria-live="polite">どの駅に行く？</h3><button id="spinWheel" class="spin-button" disabled>ルーレットを回す</button><button id="showWinner" class="outline-button" hidden>選ばれた駅のお店を見る ↓</button><button id="nextStart" class="outline-button" hidden>到着駅を次の出発駅にする</button></div></div></section>
 <section id="guide" class="section shop-section"><div class="section-head"><div><p class="eyebrow">02 / PICK YOUR BAR</p><h2>今夜の一軒。</h2></div><p>1杯1品1,000円未満を目指して。<br>駅近くの店を料理のジャンル別で探せます。</p></div>
+<details id="drop-pop" style="margin:0 0 24px">
+<summary class="outline-button" style="display:list-item;width:fit-content;cursor:pointer">ひと休み   ／   DROP POP で遊ぶ</summary>
+<iframe title="DROP POP 落ち物パズル" loading="lazy" style="display:block;width:100%;max-width:540px;aspect-ratio:2/3;height:auto;border:0;margin:16px auto;border-radius:16px" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;ja&quot;&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;DROP POP | 落ち物パズル&lt;/title&gt;
+&lt;style&gt;
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(#afd9ce 1px,transparent 1.4px) 0 0/18px 18px,#daf5e9;color:#202743;font:bold 14px system-ui,sans-serif;display:grid;place-items:center;min-height:100svh}
+main{width:min(94vw,510px,68svh);padding:12px 0;container-type:inline-size}
+header,nav,section{display:flex;align-items:center;justify-content:space-between}
+header{margin-bottom:4cqw}
+h1{margin:0;font:1000 italic 10cqw/1 Arial,sans-serif;letter-spacing:-.065em;color:#ffce55;-webkit-text-stroke:.55cqw #202743;text-shadow:0 .75cqw #202743}
+span{color:#ff859a}
+button,article,aside{border:3px solid #202743;border-radius:15px;box-shadow:3px 4px #202743;background:#fffdf4}
+button{cursor:pointer;color:inherit;font:inherit;touch-action:manipulation}
+button:active{transform:translate(2px,3px);box-shadow:none}
+header button{width:10cqw;height:10cqw;font-size:4cqw}
+section{align-items:stretch}
+article{width:61%;padding:1.6cqw;background:#fffdf4;position:relative}
+canvas{display:block;width:100%;border-radius:7px}
+aside{width:35%;padding:3cqw;display:flex;flex-direction:column;justify-content:space-between;font-size:2.75cqw}
+label{font:900 3cqw monospace;letter-spacing:.08em}
+b{display:block;font:900 5.6cqw monospace}
+hr{border:0;border-top:2px dashed #cccac5;width:100%;margin:0}
+#next{width:80%;margin:auto}
+p{margin:1cqw 0;display:flex;justify-content:space-between}
+kbd{background:#ebeae6;padding:.25em .45em;border-radius:5px;font-weight:bold}
+#start{background:#ffce55;font-size:3.2cqw;padding:2.4cqw 0;border-radius:10px}
+nav{margin-top:4cqw;gap:2cqw}
+nav button{touch-action:none;user-select:none;-webkit-touch-callout:none;flex:1;height:12cqw;font-size:5cqw}
+nav button:nth-child(3){background:#ff99ae}
+nav button:last-child{background:#74e1d2}
+#message{position:absolute;top:43%;left:5%;width:90%;background:#202743ed;color:white;text-align:center;font-size:4cqw;border-radius:10px;line-height:3}
+#message:empty{display:none}
+header h1{font-size:8.5cqw}
+.sound{width:17cqw;font-size:2.65cqw;padding:0;background:#74e1d2;border-radius:10px}
+.sound[aria-pressed=false]{background:#eeeae1;color:#56576a}
+#test{display:block;margin:3cqw auto 0;padding:1cqw 3cqw;font-size:3cqw}
+main{width:min(94vw,510px,63svh)}
+&lt;/style&gt;
+&lt;main&gt;
+&lt;header&gt;&lt;h1&gt;DROP &lt;span&gt;POP&lt;/span&gt;&lt;/h1&gt;&lt;button class=&quot;sound&quot; id=&quot;bgm&quot; aria-pressed=&quot;true&quot;&gt;BGM ON&lt;/button&gt;&lt;button class=&quot;sound&quot; id=&quot;se&quot; aria-pressed=&quot;true&quot;&gt;SE ON&lt;/button&gt;&lt;button id=&quot;reset&quot; aria-label=&quot;最初から&quot; title=&quot;最初から&quot;&gt;↺&lt;/button&gt;&lt;/header&gt;
+&lt;section&gt;
+&lt;article&gt;&lt;canvas id=&quot;board&quot; width=&quot;540&quot; height=&quot;960&quot; aria-label=&quot;プレイエリア&quot;&gt;&lt;/canvas&gt;&lt;div id=&quot;message&quot;&gt;&lt;/div&gt;&lt;/article&gt;
+&lt;aside&gt;
+&lt;div&gt;&lt;label&gt;SCORE&lt;/label&gt;&lt;b id=&quot;score&quot;&gt;000000&lt;/b&gt;&lt;/div&gt;
+&lt;div&gt;&lt;label&gt;LINES&lt;/label&gt;&lt;b id=&quot;lines&quot;&gt;00&lt;/b&gt;&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;&lt;label&gt;NEXT&lt;/label&gt;&lt;canvas id=&quot;next&quot; width=&quot;240&quot; height=&quot;180&quot;&gt;&lt;/canvas&gt;&lt;/div&gt;
+&lt;hr&gt;
+&lt;div&gt;
+&lt;p&gt;&lt;kbd&gt;← →&lt;/kbd&gt;移動&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;↑&lt;/kbd&gt;回転&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;↓&lt;/kbd&gt;下げる&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;Space&lt;/kbd&gt;一気に落下&lt;/p&gt;&lt;p&gt;&lt;kbd&gt;P&lt;/kbd&gt;一時停止&lt;/p&gt;
+&lt;/div&gt;
+&lt;button id=&quot;start&quot;&gt;▶ スタート&lt;/button&gt;
+&lt;/aside&gt;
+&lt;/section&gt;
+&lt;nav&gt;&lt;button data-key=&quot;ArrowLeft&quot; aria-label=&quot;左&quot;&gt;←&lt;/button&gt;&lt;button data-key=&quot;ArrowRight&quot; aria-label=&quot;右&quot;&gt;→&lt;/button&gt;&lt;button data-key=&quot;ArrowUp&quot; aria-label=&quot;回転&quot;&gt;↻&lt;/button&gt;&lt;button data-key=&quot;ArrowDown&quot; aria-label=&quot;下&quot;&gt;↓&lt;/button&gt;&lt;button data-key=&quot;Space&quot; aria-label=&quot;一気に落下&quot;&gt;⤓&lt;/button&gt;&lt;/nav&gt;
+&lt;button id=&quot;test&quot;&gt;♫ 音声テスト&lt;/button&gt;&lt;/main&gt;
+&lt;script&gt;
+const $=id=&gt;document.getElementById(id)
+const ctx=$(&#x27;board&#x27;).getContext(&#x27;2d&#x27;), preview=$(&#x27;next&#x27;).getContext(&#x27;2d&#x27;)
+const shapes=[[&#x27;11&#x27;,&#x27;11&#x27;],[&#x27;1111&#x27;],[&#x27;010&#x27;,&#x27;111&#x27;],[&#x27;011&#x27;,&#x27;110&#x27;],[&#x27;110&#x27;,&#x27;011&#x27;],[&#x27;10&#x27;,&#x27;10&#x27;,&#x27;11&#x27;],[&#x27;01&#x27;,&#x27;01&#x27;,&#x27;11&#x27;]]
+const colors=[&#x27;&#x27;,&#x27;#ff839f&#x27;,&#x27;#67e4cd&#x27;,&#x27;#ffd15a&#x27;,&#x27;#b699ff&#x27;,&#x27;#67bdff&#x27;,&#x27;#ff9766&#x27;,&#x27;#b4e76d&#x27;]
+const row=()=&gt;Array(9).fill(0)
+let grid,piece,next,x,y,points,lines,state,timer
+let audio,beatTimer,step=0,beatTime
+const enabled={bgm:true,se:true}, buses={}
+function blocked(){
+ $(&#x27;test&#x27;).textContent=&#x27;音声を再試行する&#x27;
+}
+function unlock(){
+ if(audio?.state===&#x27;running&#x27;)return
+ try{
+  if(navigator.audioSession)navigator.audioSession.type=&#x27;playback&#x27;
+ }catch{}
+ try{
+  if(!audio||audio.state===&#x27;closed&#x27;){
+   const Engine=window.AudioContext||window.webkitAudioContext
+   audio=new Engine()
+   for(const key of [&#x27;bgm&#x27;,&#x27;se&#x27;,&#x27;test&#x27;]){
+    buses[key]=audio.createGain()
+    buses[key].connect(audio.destination)
+   }
+   audio.onstatechange=()=&gt;{
+    if(audio.state===&#x27;running&#x27;)$(&#x27;test&#x27;).textContent=&#x27;♫ 音声テスト&#x27;
+    else if(state===&#x27;playing&#x27;)blocked()
+   }
+  }
+  audio.resume().catch(blocked)
+  setTimeout(()=&gt;{if(audio?.state!==&#x27;running&#x27;)blocked()},600)
+ }catch{blocked()}
+}
+$(&#x27;test&#x27;).onclick=()=&gt;{
+ unlock()
+ if(!audio)return
+ ;[72,76,79].forEach((n,i)=&gt;note(&#x27;test&#x27;,n,audio.currentTime+.05+i*.16,.32,.22,&#x27;sine&#x27;))
+}
+for(const event of [&#x27;click&#x27;,&#x27;keydown&#x27;,&#x27;touchend&#x27;]){
+ document.addEventListener(event,()=&gt;{
+  if(state===&#x27;playing&#x27;&amp;&amp;(enabled.bgm||enabled.se)&amp;&amp;audio?.state!==&#x27;running&#x27;)unlock()
+ },true)
+}
+function note(bus,pitch,time,length,volume,wave){
+ const osc=audio.createOscillator(),env=audio.createGain()
+ osc.type=wave
+ osc.frequency.value=440*2**((pitch-69)/12)
+ env.gain.setValueAtTime(0,time)
+ env.gain.linearRampToValueAtTime(volume,time+.006)
+ env.gain.exponentialRampToValueAtTime(volume*.42,time+length*.55)
+ env.gain.exponentialRampToValueAtTime(.0001,time+length)
+ osc.connect(env).connect(buses[bus])
+ osc.start(time);osc.stop(time+length)
+}
+function effect(notes,gap=.06,length=.14){
+ if(audio&amp;&amp;enabled.se)notes.forEach((n,i)=&gt;note(&#x27;se&#x27;,n,audio.currentTime+i*gap,length,.19,&#x27;triangle&#x27;))
+}
+const tune=[
+ [76,0,79,81,0,79,72,74],[76,0,72,0,69,72,76,0],
+ [77,0,76,72,0,69,72,0],[71,74,0,79,0,74,71,0],
+ [76,79,0,84,0,83,79,0],[81,0,76,72,0,76,79,0],
+ [77,76,0,72,74,0,77,0],[79,0,74,71,72,0,0,0]
+]
+function tick(){
+ if(beatTime&lt;audio.currentTime)beatTime=audio.currentTime
+ while(beatTime&lt;audio.currentTime+.1){
+  const bar=Math.floor(step/8),i=step%8,root=[48,45,41,43][bar%4]
+  const melody=tune[bar][i]
+  if(melody)note(&#x27;bgm&#x27;,melody,beatTime,.29,.06,&#x27;square&#x27;)
+  if(i%2===0)note(&#x27;bgm&#x27;,root+[0,7,12,7][i/2],beatTime,.38,.15,&#x27;triangle&#x27;)
+  if(i%4===2)note(&#x27;bgm&#x27;,88,beatTime,.05,.025,&#x27;sine&#x27;)
+  step=(step+1)%64
+  beatTime+=.225
+ }
+}
+function syncSound(){
+ clearInterval(beatTimer)
+ if(!audio)return
+ const play=enabled.bgm&amp;&amp;state===&#x27;playing&#x27;
+ buses.bgm.gain.setTargetAtTime(+play,audio.currentTime,.012)
+ buses.se.gain.setTargetAtTime(+(enabled.se&amp;&amp;[&#x27;playing&#x27;,&#x27;over&#x27;].includes(state)),audio.currentTime,.005)
+ if(play){
+  beatTime=audio.currentTime+.03
+  tick()
+  beatTimer=setInterval(tick,50)
+ }
+}
+for(const key of Object.keys(enabled)){
+ const button=$(key)
+ button.onclick=()=&gt;{
+  unlock()
+  enabled[key]=!enabled[key]
+  button.setAttribute(&#x27;aria-pressed&#x27;,enabled[key])
+  button.textContent=key.toUpperCase()+(enabled[key]?&#x27; ON&#x27;:&#x27; OFF&#x27;)
+  if(key===&#x27;bgm&#x27;)syncSound()
+  else if(audio){
+   buses.se.gain.setTargetAtTime(+enabled.se,audio.currentTime,.005)
+   effect([76,83])
+  }
+ }
+}
+function create(i=Math.floor(Math.random()*shapes.length)){
+ return shapes[i].map(s=&gt;Array.from(s,n=&gt;Number(n)*(i+1)))
+}
+function cells(matrix,fn){
+ matrix.forEach((r,j)=&gt;r.forEach((v,i)=&gt;{if(v)fn(i,j,v)}))
+}
+function fits(a,b,m=piece){
+ return m.every((r,j)=&gt;r.every((v,i)=&gt;!v||grid[b+j]?.[a+i]===0))
+}
+function bottom(){
+ let b=y
+ while(fits(x,b+1))b++
+ return b
+}
+function tile(c,i,j,v,ghost=false){
+ c.save()
+ c.translate(i*60,j*60)
+ function box(offset,height,color){
+  c.fillStyle=color
+  c.beginPath()
+  c.roundRect(3,offset,54,height,9)
+  c.fill()
+ }
+ if(ghost){
+  c.strokeStyle=colors[v]
+  c.lineWidth=3
+  c.strokeRect(6,6,48,48)
+ }else{
+  box(3,54,colors[v])
+  box(3,54,&#x27;#16163044&#x27;)
+  box(3,46,colors[v])
+  c.fillStyle=&#x27;#ffffff88&#x27;
+  c.fillRect(11,10,29,5)
+ }
+ c.restore()
+}
+function draw(){
+ ctx.fillStyle=&#x27;#202743&#x27;
+ ctx.fillRect(0,0,540,960)
+ ctx.fillStyle=&#x27;#2b3352&#x27;
+ for(let i=0;i&lt;9;i++)for(let j=0;j&lt;16;j++)ctx.fillRect(i*60+1,j*60+1,58,58)
+ cells(grid,(i,j,v)=&gt;tile(ctx,i,j,v))
+ if(state!==&#x27;over&#x27;){
+  const b=bottom()
+  cells(piece,(i,j,v)=&gt;tile(ctx,x+i,b+j,v,true))
+  cells(piece,(i,j,v)=&gt;tile(ctx,x+i,y+j,v))
+ }
+ preview.clearRect(0,0,240,180)
+ cells(next,(i,j,v)=&gt;tile(preview,i+(4-next[0].length)/2,j+(3-next.length)/2,v))
+ $(&#x27;score&#x27;).textContent=String(points).padStart(6,&#x27;0&#x27;)
+ $(&#x27;lines&#x27;).textContent=String(lines).padStart(2,&#x27;0&#x27;)
+ $(&#x27;message&#x27;).textContent=({paused:&#x27;一時停止中&#x27;,over:&#x27;ゲームオーバー&#x27;})[state]||&#x27;&#x27;
+ $(&#x27;start&#x27;).textContent=({ready:&#x27;▶ スタート&#x27;,playing:&#x27;Ⅱ 一時停止&#x27;,paused:&#x27;▶ 再開&#x27;,over:&#x27;もう一度&#x27;})[state]
+}
+function reset(){
+ stopHold()
+ clearTimeout(timer)
+ grid=Array.from({length:16},row)
+ points=lines=0
+ piece=create(0);next=create(1);x=3;y=0
+ state=&#x27;ready&#x27;;step=0;syncSound()
+ ;[&#x27;000005500&#x27;,&#x27;000440550&#x27;,&#x27;114400030&#x27;,&#x27;112222333&#x27;].forEach((s,i)=&gt;grid[12+i]=Array.from(s,Number))
+ y=3
+ draw()
+}
+function schedule(){
+ clearTimeout(timer)
+ if(state===&#x27;playing&#x27;)timer=setTimeout(()=&gt;move(&#x27;ArrowDown&#x27;),Math.max(130,800-lines*25))
+}
+function lock(){
+ stopHold()
+ cells(piece,(i,j,v)=&gt;grid[y+j][x+i]=v)
+ grid=grid.filter(r=&gt;r.includes(0))
+ const count=16-grid.length
+ points+=100*count**2
+ lines+=count
+ while(grid.length&lt;16)grid.unshift(row())
+ piece=next;next=create();x=Math.floor((9-piece[0].length)/2);y=0
+ if(!fits(x,y)){
+  state=&#x27;over&#x27;;syncSound();effect([67,63,60,55,48],.13,.4)
+ }else if(count)effect([72,76,79,84,88,91,96].slice(0,3+count),.075,.32)
+ else effect([48,40],.035,.17)
+}
+function toggle(){
+ stopHold()
+ if(state===&#x27;over&#x27;)reset()
+ if(state===&#x27;ready&#x27;){grid=Array.from({length:16},row);y=0}
+ state=state===&#x27;playing&#x27;?&#x27;paused&#x27;:&#x27;playing&#x27;
+ if(state===&#x27;playing&#x27;)unlock()
+ syncSound()
+ if(state===&#x27;playing&#x27;)effect([72,79],.1,.25)
+ schedule();draw()
+}
+function move(key){
+ if(state===&#x27;ready&#x27;)toggle()
+ if(state!==&#x27;playing&#x27;)return
+ if(key===&#x27;ArrowUp&#x27;){
+  const rotated=piece[0].map((_,i)=&gt;piece.map(r=&gt;r[i]).reverse())
+  for(const shift of [0,-1,1,-2,2,-3,3]){
+   if(fits(x+shift,y,rotated)){piece=rotated;x+=shift;effect([74,81],.035);break}
+  }
+ }else if(key===&#x27;ArrowLeft&#x27;||key===&#x27;ArrowRight&#x27;){
+  const a=x+(key===&#x27;ArrowLeft&#x27;?-1:1)
+  if(fits(a,y)){x=a;effect([69],0,.065)}
+ }else{
+  if(key===&#x27;Space&#x27;){points+=bottom()-y;y=bottom()}
+  if(fits(x,y+1))y++
+  else lock()
+  schedule()
+ }
+ draw()
+}
+$(&#x27;start&#x27;).onclick=toggle
+$(&#x27;reset&#x27;).onclick=reset
+let held=null
+function stopHold(){
+ clearTimeout(held?.timer)
+ held=null
+}
+window.addEventListener(&#x27;blur&#x27;,stopHold)
+document.querySelectorAll(&#x27;nav button&#x27;).forEach(btn=&gt;{
+ const key=btn.dataset.key
+ if(!window.PointerEvent||![&#x27;ArrowLeft&#x27;,&#x27;ArrowRight&#x27;,&#x27;ArrowDown&#x27;].includes(key)){
+  btn.onclick=()=&gt;move(key)
+  return
+ }
+ btn.oncontextmenu=e=&gt;e.preventDefault()
+ btn.onpointerdown=e=&gt;{
+  if(e.button!==0||!e.isPrimary)return
+  stopHold()
+  btn.setPointerCapture(e.pointerId)
+  move(key)
+  if(state!==&#x27;playing&#x27;)return
+  const press=held={id:e.pointerId}
+  function repeat(){
+   if(held!==press)return
+   move(key)
+   if(held===press)press.timer=setTimeout(repeat,key===&#x27;ArrowDown&#x27;?45:65)
+  }
+  press.timer=setTimeout(repeat,200)
+ }
+ btn.onpointerup=btn.onpointercancel=btn.onlostpointercapture=e=&gt;{
+  if(held?.id===e.pointerId)stopHold()
+ }
+ btn.onclick=e=&gt;{if(e.detail===0)move(key)}
+})
+window.onkeydown=e=&gt;{
+ if(![&#x27;ArrowLeft&#x27;,&#x27;ArrowRight&#x27;,&#x27;ArrowUp&#x27;,&#x27;ArrowDown&#x27;,&#x27;Space&#x27;,&#x27;KeyP&#x27;].includes(e.code))return
+ e.preventDefault()
+ if(e.repeat&amp;&amp;[&#x27;KeyP&#x27;,&#x27;Space&#x27;,&#x27;ArrowUp&#x27;].includes(e.code))return
+ if(e.code===&#x27;KeyP&#x27;)toggle()
+ else move(e.code)
+}
+document.addEventListener(&#39;closeGame&#39;,()=>{if(state===&#39;playing&#39;)toggle()})
+document.onvisibilitychange=()=&gt;{if(document.hidden&amp;&amp;state===&#x27;playing&#x27;)toggle()}
+reset()
+&lt;/script&gt;
+&lt;/html&gt;
+"></iframe>
+</details>
+<script>
+const gamePanel=document.getElementById('drop-pop')
+gamePanel.addEventListener('toggle',()=>{
+ if(!gamePanel.open)gamePanel.querySelector('iframe').contentWindow.document?.dispatchEvent(new Event('closeGame'))
+})
+</script>
 <div class="filters"><label class="search-box"><span>⌕</span><input id="searchInput" placeholder="店名・駅名・キーワードで検索"></label><select id="stationSelect" aria-label="駅"></select><select id="genreSelect" aria-label="ジャンル"></select><button id="favoritesOnly" class="outline-button">♡ お気に入り</button><button id="resetFilters" class="reset-button">リセット</button></div><div class="results-line"><span id="resultCount">0件を表示</span><span id="candidateTotal">158 CANDIDATE SPOTS</span></div><div id="shopCards" class="shop-grid"></div></section>
 <section class="manifesto"><p class="eyebrow">03 / THE LOOP IS YOURS</p><h2>目的地は、<em>一杯先。</em></h2><p>一駅だけでも、環状線をぐるり一周でも。<br>自分だけの飲み歩きルートを見つけよう。</p><a href="#guide">EXPLORE THE STATIONS ↑</a></section></main>
 <footer><a class="brand" href="#"><span class="brand-mark">LN</span><span>LOOP <b>NOMI</b><small>OSAKA BAR HOPPING GUIDE</small></span></a><div class="footer-note">© LOOP NOMI / PERSONAL LOCAL GUIDE</div><p class="disclaimer">掲載価格は参考額で、税込・席料・利用条件が異なる場合があります。掲載店は候補です。営業状況・営業時間・予算・駅からの距離は来店前に各店舗の公式情報等でご確認ください。</p></footer><script src="app.js?v=20261213-menu2"></script></body></html>
