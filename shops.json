@@ -51,7 +51,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%A4%A7%E8%A1%86%E5%91%91%E5%87%A6%20%E3%82%B5%E3%82%AB%E3%82%B0%E3%83%A9%20%E6%9C%AC%E5%BA%97%20%E5%A4%A7%E9%98%AA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-02.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://ameblo.jp/oishiitabi/entry-12843832117.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "炙りしめ鯖",
+    "representativeFoodPrice": 430,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270101/27133044/dtlrvwlst/B514665352/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大阪",
@@ -78,7 +86,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%A8%E3%81%AA%E3%82%8A%E3%81%AE%E3%82%B8%E3%83%A3%E3%83%83%E3%82%AF%E3%81%A8%E3%83%9E%E3%83%81%E3%83%AB%E3%83%80%20%E3%83%AB%E3%82%AF%E3%82%A2%E5%A4%A7%E9%98%AA%E5%BA%97%20%E5%A4%A7%E9%98%AA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-03.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ジャスミンハイ",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://lunlunlunch-sweets.blog.jp/archives/30700308.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "いか雲丹あえ",
+    "representativeFoodPrice": 630,
+    "representativeFoodSource": "https://lunlunlunch-sweets.blog.jp/archives/30700308.html",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大阪",
@@ -104,7 +120,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%8A%80%E5%BA%A7%E5%B1%8B%20%E5%A4%A7%E9%98%AA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "東京ハイボール",
+    "representativeDrinkPrice": 400,
+    "representativeDrinkSource": "https://skynet-c.jp/blog/article01/category/ookawa/20250314-15963/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "牛たたき",
+    "representativeFoodPrice": 250,
+    "representativeFoodSource": "https://skynet-c.jp/blog/article01/category/ookawa/20250314-15963/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大阪",
@@ -130,7 +154,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E6%A2%85%E7%94%B0%E8%8A%9D%E7%94%B0%E4%B8%80%E4%B8%81%E7%9B%AE%20%E3%81%BE%E3%81%90%E3%82%8D%E3%82%84%20%E5%A4%A7%E9%98%AA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeFood": "まぐろのスペアリブ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://r.gnavi.co.jp/69cbzgw70000/map/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270101/27053730/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "大阪",
@@ -157,7 +189,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%BE%B3%E7%94%B0%E9%85%92%E5%BA%97%20%E8%A5%BF%E6%A2%85%E7%94%B0%E5%BA%97%20%E5%A4%A7%E9%98%AA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ザ・プレミアム・モルツ",
+    "representativeDrinkPrice": 380,
+    "representativeDrinkSource": "https://www.1bld.com/shopguide/gourmet/10631/index.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "鶏もも肉の唐揚げ",
+    "representativeFoodPrice": 390,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270101/27069515/dtlrvwlst/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大阪",
@@ -186,7 +226,13 @@
     "photo": null,
     "photoStatus": "未取得",
     "representativeFood": "鶏の山椒焼き",
-    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270101/27133620/dtlrvwlst/B531057278/"
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270101/27133620/dtlrvwlst/B531057278/",
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": 300,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270101/27133620/dtlrvwlst/B531057278/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFoodPrice": 250,
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大阪",
@@ -213,7 +259,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%85%92%E5%A0%B4%20%E3%81%8A%E3%81%A1%E3%82%87%E3%81%BC%20%E5%A4%A7%E9%98%AA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ハイボール（平日11:30〜19:00）",
+    "representativeDrinkPrice": 110,
+    "representativeDrinkSource": "https://sakaba-ochobo.com/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "どて煮込み（110円〜）",
+    "representativeFoodPrice": 110,
+    "representativeFoodSource": "https://sakaba-ochobo.com/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大阪",
@@ -242,7 +296,11 @@
     "photo": null,
     "photoStatus": "未取得",
     "representativeDrink": "白ワイン",
-    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270101/27087097/"
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270101/27087097/",
+    "representativeFood": "おまかせお造り5種盛り",
+    "representativeFoodPrice": 869,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270101/27087097/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "福島",
@@ -269,7 +327,11 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%84%BC%E3%81%8D%E3%81%A8%E3%82%93%20%E5%A4%A7%E6%A3%AE%E5%95%86%E5%BA%97%20%E7%A6%8F%E5%B3%B6%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-04.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "焼きとん",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270202/27138272/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "福島",
@@ -296,7 +358,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%A6%8F%E5%B3%B6%E9%85%92%E5%A0%B4%20%E7%A6%8F%E5%B3%B6%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-05.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "日本酒（通の辛口・1合）",
+    "representativeDrinkPrice": 319,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270108/27113904/dtlmenu/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "本まぐろ造り",
+    "representativeFoodPrice": 590,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270108/27113904/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "福島",
@@ -323,7 +393,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A3%E3%81%A6%E5%91%91%E3%82%80%E6%89%80%20%E3%81%97%E3%82%83%E3%81%B9%E3%82%8D%E3%81%B0%20%E7%A6%8F%E5%B3%B6%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-06.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "チューハイ",
+    "representativeDrinkPrice": 350,
+    "representativeDrinkSource": "https://www.lavietaste.com/zh-TW/restaurant/229071",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "焼き鳥",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270108/27003157/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "福島",
@@ -349,7 +427,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89%20%E3%82%A8%E3%82%A4%E3%82%B8%20%E7%A6%8F%E5%B3%B6%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": 539,
+    "representativeDrinkSource": "https://roborpa.com/kansai/store/fs011/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "カニ味噌と半熟味玉のポテサラ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://nen2.com/12pd",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "福島",
@@ -377,7 +463,11 @@
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E8%8B%A5%E8%91%89%E5%B1%8B%20%E7%A6%8F%E5%B3%B6%E5%BA%97%20%E7%A6%8F%E5%B3%B6%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
     "photoStatus": null,
     "representativeFood": "塩焼きメニュー（特製ねぎ付き）",
-    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270108/27005291/dtlmenu/"
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270108/27005291/dtlmenu/",
+    "representativeDrink": "香るエール生ビール",
+    "representativeDrinkPrice": 500,
+    "representativeDrinkSource": "https://www.hotpepper.jp/strJ000018968/drink/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "福島",
@@ -404,7 +494,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%9B%E3%82%93%E3%81%B9%E3%82%8D%20%E3%82%86%E3%81%86%E3%81%98%20%E7%A6%8F%E5%B3%B6%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "チューハイ（税抜99円）",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://yuufood.co.jp/yuji/fukushima/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "肉盛り",
+    "representativeFoodPrice": 638,
+    "representativeFoodSource": "https://yuufood.co.jp/yuji/fukushima/menu/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "福島",
@@ -431,7 +529,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E5%91%91%E3%81%BF%20%E3%81%82%E3%81%9F%E3%82%8A%E3%82%84%E9%A3%9F%E5%A0%82%20%E7%A6%8F%E5%B3%B6%E5%BA%97%20%E7%A6%8F%E5%B3%B6%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ブラックニッカクリア",
+    "representativeDrinkPrice": 380,
+    "representativeDrinkSource": "https://atariyashokudo.shinanotei.jp/fukushima/food-and-drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "げんこつかき揚げ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://atariyashokudo.shinanotei.jp/fukushima/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "福島",
@@ -458,7 +564,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%A4%A7%E8%A1%86%E9%85%92%E5%A0%B4%E3%81%A8%E3%81%A3%E3%81%B7%E3%81%8F%20%E7%A6%8F%E5%B3%B6%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": 290,
+    "representativeDrinkSource": "https://www.mail.hotpepper.jp/strJ004633673/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "刺身",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://r.gnavi.co.jp/bxsth6c90000/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "福島",
@@ -542,7 +656,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%AF%E3%81%9B%E5%B7%9D%20%E9%87%8E%E7%94%B0%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-08.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://watana-be.sakura.ne.jp/tabenoMe/archives/1185",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "とんぺい焼",
+    "representativeFoodPrice": 350,
+    "representativeFoodSource": "https://watana-be.sakura.ne.jp/tabenoMe/archives/1185",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "野田",
@@ -569,7 +691,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%84%BC%E3%81%8D%E9%B3%A5%E3%81%A8%E3%81%8A%E3%81%A4%E3%81%BE%E3%81%BF%20%E4%BD%90%E8%97%A4%20%E9%87%8E%E7%94%B0%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-09.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "黒ラベル",
+    "representativeDrinkPrice": 429,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270108/27131378/dtlmenu/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "にんたま",
+    "representativeFoodPrice": 330,
+    "representativeFoodSource": "https://www.mail.hotpepper.jp/strJ003365672/food/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "野田",
@@ -596,7 +726,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E8%B5%A4%E7%A6%BF%E9%85%92%E5%BA%97%20%E9%87%8E%E7%94%B0%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "琥泉 純米吟醸おりがらみ",
+    "representativeDrinkPrice": 460,
+    "representativeDrinkSource": "https://retty.me/area/PRE27/ARE618/SUB8904/STAN3456/LCAT1/CAT350/PUR46/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "洋食焼き",
+    "representativeFoodPrice": 240,
+    "representativeFoodSource": "https://retty.me/area/PRE27/ARE618/SUB8904/STAN3456/LCAT1/CAT350/PUR46/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "野田",
@@ -623,7 +761,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E9%A3%B2%E3%81%BF%E5%87%A6%20%E3%81%94%E3%82%8D%E3%81%8F%20%E9%87%8E%E7%94%B0%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "おでん",
+    "representativeFoodPrice": 100,
+    "representativeFoodSource": "https://retty.me/area/PRE27/ARE618/SUB8904/STAN3456/LCAT1/CAT350/PUR46/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://noda-bar.souzouiinkai.com/shops",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "野田",
@@ -650,7 +796,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%82%AD%E5%B1%8B%20%E3%81%B8%E3%81%B9%E3%82%8C%E3%81%91%20%E9%87%8E%E7%94%B0%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270108/27136541/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "焼き鳥",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270108/27136541/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "西九条",
@@ -679,7 +833,11 @@
     "photo": "photos/shop-10.jpg",
     "photoStatus": "未取得",
     "representativeFood": "大阪たこ焼き串",
-    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27147653/dtlmenu/"
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27147653/dtlmenu/",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://getnews.jp/archives/3706066",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "西九条",
@@ -767,7 +925,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%84%BC%E3%81%8D%E3%81%A8%E3%82%93%20%E5%A4%A7%E6%A3%AE%E5%95%86%E5%BA%97%20%E8%A5%BF%E4%B9%9D%E6%9D%A1%E5%BA%97%20%E8%A5%BF%E4%B9%9D%E6%9D%A1%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "アサヒスーパードライ",
+    "representativeDrinkPrice": 539,
+    "representativeDrinkSource": "https://omorishoten-nishikujyou.owst.jp/drinks",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "焼きとん",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://omorishoten-nishikujyou.owst.jp/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "西九条",
@@ -793,7 +959,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%B1%85%E9%85%92%E5%B1%8B%20%E6%AD%A3%20%E8%A5%BF%E4%B9%9D%E6%9D%A1%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "ジムビームハイボール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://www.hotpepper.jp/strJ003450933/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "お造り盛合せ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://izakaya-masa-nishikujyo.owst.jp/courses/173923734",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "西九条",
@@ -820,7 +994,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%8D%83%E7%9F%B3%E9%85%92%E8%94%B5%20%E8%A5%BF%E4%B9%9D%E6%9D%A1%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "日本酒（1合）",
+    "representativeDrinkPrice": 300,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270401/27021883/dtlrvwlst/B529303046/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "鳥はらみ鉄板焼き",
+    "representativeFoodPrice": 400,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27021883/dtlrvwlst/B529303046/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "西九条",
@@ -847,7 +1029,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%9F%E3%81%93%E5%AE%B6%E3%83%BB%E8%BC%9D%20%E8%A5%BF%E4%B9%9D%E6%9D%A1%E5%BA%97%20%E8%A5%BF%E4%B9%9D%E6%9D%A1%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "生ビール中",
+    "representativeDrinkPrice": 400,
+    "representativeDrinkSource": "https://blog.livedoor.jp/legend_bob/archives/52316469.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "たこ焼き（6個）",
+    "representativeFoodPrice": 450,
+    "representativeFoodSource": "https://www.echotrip.com/221920/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "西九条",
@@ -935,7 +1125,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E5%91%91%E3%81%BF%E9%85%92%E5%A0%B4%20%E3%81%88%20%E5%BC%81%E5%A4%A9%E7%94%BA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-13.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "生ビール中",
+    "representativeDrinkPrice": 330,
+    "representativeDrinkSource": "https://roborpa.com/kansai/store/bt003/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "地鶏ももたたき",
+    "representativeFoodPrice": 330,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27152702/dtlrvwlst/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "弁天町",
@@ -962,7 +1160,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%9F%E3%82%93%E3%81%BD%E3%81%BD%20%E5%BC%81%E5%A4%A9%E7%94%BA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-14.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "グラスワイン ハーフ",
+    "representativeDrinkPrice": 366,
+    "representativeDrinkSource": "https://r.gnavi.co.jp/k737803/menu5/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "だし巻き卵",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27053022/?cid=faq_kuchikomi",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "弁天町",
@@ -989,7 +1195,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BC%8A%E5%8B%A2%E5%B1%8B%20%E5%BC%81%E5%A4%A9%E7%94%BA%E5%BA%97%20%E5%BC%81%E5%A4%A9%E7%94%BA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-15.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "三郎丸ハイボール",
+    "representativeDrinkPrice": 528,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270401/27043676/dtlmenu/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "キムチ屋さんのキムチ",
+    "representativeFoodPrice": 308,
+    "representativeFoodSource": "https://iseya-benten.foodre.jp/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "弁天町",
@@ -1015,7 +1229,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E6%9D%BE%E6%A0%84%E4%B8%B8%20%E5%BC%81%E5%A4%A9%E7%94%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "クリアアサヒ 中ジョッキ",
+    "representativeDrinkPrice": 418,
+    "representativeDrinkSource": "https://r.gnavi.co.jp/k837100/menu10/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "蓮根まんじゅう海老身餡かけ",
+    "representativeFoodPrice": 748,
+    "representativeFoodSource": "https://www.hotpepper.jp/strJ000637819/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "弁天町",
@@ -1042,7 +1264,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E5%91%91%E3%81%BF%20%E6%9C%A8%E6%9D%91%E5%B1%8B%20%E5%BC%81%E5%A4%A9%E7%94%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "角ハイボール",
+    "representativeDrinkPrice": 380,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270401/27065728/dtlphotolst/smp2/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ホルモン焼",
+    "representativeFoodPrice": 400,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27065728/dtlphotolst/smp2/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "弁天町",
@@ -1069,7 +1299,11 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E8%A5%BF%E6%9D%91%E9%85%92%E5%BA%97%20%E5%BC%81%E5%A4%A9%E7%94%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "発泡酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270401/27087644/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "弁天町",
@@ -1096,7 +1330,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%A3%AF%E7%94%B0%E9%85%92%E5%BA%97%20%E5%BC%81%E5%A4%A9%E7%94%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "越後 杜氏の里（半合）",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://retty.me/area/PRE27/ARE93/SUB62204/100001507192/41832604/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "焼きシャケ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://retty.me/area/PRE27/ARE93/SUB62204/100001507192/41832604/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "弁天町",
@@ -1150,7 +1392,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%83%9F%E3%83%83%E3%83%81%E3%82%A3%E3%83%BC%20%E5%A4%A7%E6%AD%A3%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-16.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": 320,
+    "representativeDrinkSource": "https://ameblo.jp/yamaderayamadera/entry-12416334636.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "さきいかキムチ",
+    "representativeFoodPrice": 200,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27075731/dtlrvwlst/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大正",
@@ -1177,7 +1427,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%BF%E3%81%AE%E3%82%8A%E3%82%84%20%E5%A4%A7%E6%AD%A3%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-17.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "缶ハイボール",
+    "representativeDrinkPrice": 350,
+    "representativeDrinkSource": "https://kansai-onna.com/nomitabearuki/area/taisho-minoriya/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "高野豆腐の卵とじ",
+    "representativeFoodPrice": 250,
+    "representativeFoodSource": "https://kansai-onna.com/nomitabearuki/area/taisho-minoriya/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大正",
@@ -1230,7 +1488,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%B0%E3%83%BC%E3%83%8B%E3%83%BC%E3%82%BA%20%E5%A4%A7%E6%AD%A3%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeFood": "ゴーヤ天",
+    "representativeFoodPrice": 580,
+    "representativeFoodSource": "https://r.gnavi.co.jp/kbd6700/menu1/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "クリストフェル ベルジャン ホワイト",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://www.mail.hotpepper.jp/strJ001126288/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "大正",
@@ -1256,7 +1522,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%BE%E3%82%8B%E3%81%A8%E3%81%8F%20%E5%A4%A7%E6%AD%A3%E5%BA%97%20%E5%A4%A7%E6%AD%A3%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "レモン酎ハイ",
+    "representativeDrinkPrice": 495,
+    "representativeDrinkSource": "https://roborpa.com/kansai/store/ts006/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "枝豆",
+    "representativeFoodPrice": 330,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27159516/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大正",
@@ -1282,7 +1556,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%A4%A7%E6%AD%A3%E3%82%B5%E3%83%AD%E3%83%B3%20%E9%AB%AD%E3%81%A8%E3%83%9C%E3%83%B0%E3%83%B3%20%E5%A4%A7%E6%AD%A3%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "電気ブランのハイボール",
+    "representativeDrinkPrice": 460,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270401/27119536/?cid=faq_business_hours",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "塩山椒唐揚げ",
+    "representativeFoodPrice": 120,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27119536/?cid=faq_business_hours",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大正",
@@ -1309,7 +1591,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E5%91%91%E5%87%A6%20%E5%A4%A7%E5%B7%9D%20%E5%A4%A7%E6%AD%A3%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "瓶ビール（大）",
+    "representativeDrinkPrice": 550,
+    "representativeDrinkSource": "https://note.com/kintaro_2001/n/ne3781c0a205c",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "湯豆腐",
+    "representativeFoodPrice": 180,
+    "representativeFoodSource": "https://note.com/kintaro_2001/n/ne3781c0a205c",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大正",
@@ -1336,7 +1626,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E9%A3%B2%E3%81%BF%E5%87%A6%20%E9%9B%84%20%E5%A4%A7%E6%AD%A3%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "おでん（150円〜）",
+    "representativeFoodPrice": 150,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27150346/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://r.gnavi.co.jp/hj1a7av80000/menu1/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "大正",
@@ -1363,7 +1661,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%83%90%E3%83%BC%E3%83%99%E3%82%AD%E3%83%A5%E3%83%BC%20%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%20%E3%83%A2%E3%82%A6%20%E5%A4%A7%E6%AD%A3%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": 280,
+    "representativeDrinkSource": "https://ameblo.jp/yusuke-alpaca/entry-12845473248.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ホルモン焼き",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270401/27116060/dtlrvwlst/B511685608/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大正",
@@ -1390,7 +1696,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%B9%83%E3%83%8E%E5%AE%B6%20%E5%A4%A7%E6%AD%A3%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "清酒出汁割り（グラス）",
+    "representativeDrinkPrice": 330,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270401/27020414/dtlmenu/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "おでん（たまご）",
+    "representativeFoodPrice": 100,
+    "representativeFoodSource": "https://nonoya.shop/nonoyaoden",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1417,7 +1731,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E5%91%91%20%E5%B2%B3%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-19.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "キリン一番搾り（小ジョッキ）",
+    "representativeDrinkPrice": 300,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27129750/dtlmenu/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "キムチの唐揚げ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27129750/dtlrvwlst/B511317981/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1444,7 +1766,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%8F%B0%E6%89%80%20%E3%81%AD%E3%81%A5%E3%81%8F%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-20.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "紅茶のお酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27142165/dtlrvwlst/B536927032/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "サワラ焼き霜",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27142165/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1471,7 +1801,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%89%84%E6%9D%BF%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%B8%E3%82%89%E3%81%A1%E3%82%87%E3%82%93%E3%81%BA%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-21.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "ミックスお好み焼き",
+    "representativeFoodPrice": 1250,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27066986/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "焼酎",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27066986/dtlrvwlst/B133993242/?type=0",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1497,7 +1835,11 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%8F%E3%81%84%E3%81%97%E3%82%93%E5%9D%8A%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeFood": "お好み焼き",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://r.gnavi.co.jp/mx2ecauz0000/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1523,7 +1865,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E6%B8%A1%E9%83%A8%E9%85%92%E5%BA%97%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": 400,
+    "representativeDrinkSource": "https://retty.me/area/PRE27/ARE94/SUB62309/STAN6860/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "鯖の塩焼き",
+    "representativeFoodPrice": 400,
+    "representativeFoodSource": "https://retty.me/area/PRE27/ARE94/SUB62309/STAN6860/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1549,7 +1899,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E9%A3%B2%E3%81%BF%20%E9%99%BD%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "瓶ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270202/27117362/dtlrvwlst/B508307440/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "生つくね",
+    "representativeFoodPrice": 450,
+    "representativeFoodSource": "https://retty.me/area/PRE27/LCAT1/CAT103/city/27111/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1576,7 +1934,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%A0%E3%82%8B%E3%81%BE%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "中トロ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27131461/dtlrvwlst/B536620008/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27131461/dtlrvwlst/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1603,7 +1969,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%AF%BF%E5%8F%B8%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%98%E3%82%85%E3%82%93%E5%B9%B3%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "生ビール（中）",
+    "representativeDrinkPrice": 400,
+    "representativeDrinkSource": "https://www.hotpepper.jp/strJ000741147/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "寿司",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://12c6.nen2.com/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1630,7 +2004,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%93%E3%81%A0%E3%82%8F%E3%82%8A%E5%B1%85%E9%85%92%E5%B1%8B%20%E3%81%BE%E3%82%8B%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27018207/dtlrvwlst/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "チキン南蛮（メニュー例）",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27018207/dtlrvwlst/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "芦原橋",
@@ -1657,7 +2039,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%84%E3%81%8D%E3%81%A8%E3%82%8A%E4%B8%80%E7%95%AA%20%E5%A4%A7%E5%9B%BD%E7%94%BA%E5%BA%97%20%E8%8A%A6%E5%8E%9F%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "焼き鳥",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27026943/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://restaurantguru.jp/Yakitori-Ichiban-Daikokucho-Store-Osaka-Osaka-Prefecture",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "今宮",
@@ -1684,7 +2074,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%85%92%E3%81%A8%E8%82%B4%E3%81%A8%E4%B8%B2%E3%82%AB%E3%83%84%20%E5%85%83%E3%81%A1%E3%82%83%E3%82%93%20%E4%BB%8A%E5%AE%AE%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-22.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "元ちゃんギョーザ",
+    "representativeFoodPrice": 380,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27100104/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27100104/dtlrvwlst/B394776150/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "今宮",
@@ -1764,7 +2162,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Zion%20%E4%BB%8A%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeFood": "コプチャントッポッキ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270202/27073801/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "焼酎",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270202/27073801/table/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "今宮",
@@ -1791,7 +2197,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%90%89%E9%B3%A5%20%E5%A4%A7%E5%9B%BD%E7%94%BA%E5%BA%97%20%E4%BB%8A%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "焼き鳥",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27026679/?cid=faq_access",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27026679/?cid=faq_business_hours",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "今宮",
@@ -1848,7 +2262,11 @@
     "photoStatus": "未取得",
     "representativeFood": "焼き鳥盛り合わせ",
     "representativeFoodSource": "https://www.hotpepper.jp/strJ001258004/food/",
-    "representativeFoodPrice": 869
+    "representativeFoodPrice": 869,
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27115482/dtlrvwlst/B540334224/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "今宮",
@@ -1876,8 +2294,10 @@
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%A4%83%E5%AD%90%E6%88%BF%20%E5%8C%85%E3%83%A0%20%E4%BB%8A%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
     "photoStatus": "未取得",
-    "representativeFood": "焼き餃子",
-    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27129988/"
+    "representativeFood": "焼餃子（無添加）",
+    "representativeFoodSource": "https://map.yahoo.co.jp/v3/place/B7fs31AnT9c/menu",
+    "representativeFoodPrice": 120,
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "新今宮",
@@ -1904,7 +2324,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%B2%A9%E7%94%B0%E5%B1%8B%E9%85%92%E5%BA%97%20%E6%96%B0%E4%BB%8A%E5%AE%AE%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-25.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "レモン酎ハイ",
+    "representativeDrinkPrice": 340,
+    "representativeDrinkSource": "https://roborpa.com/kansai/store/si004/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "むし豚",
+    "representativeFoodPrice": 380,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27004161/dtlrvwlst/B529090738/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "新今宮",
@@ -1931,7 +2359,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%84%E3%81%BE%E3%81%A8%E5%B1%8B%203%E5%8F%B7%E5%BA%97%20%E6%96%B0%E4%BB%8A%E5%AE%AE%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-26.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "にごり酒（180ml）",
+    "representativeDrinkPrice": 470,
+    "representativeDrinkSource": "https://www.tv-osaka.co.jp/ip4/tabi_smp/onair/spot_otona/1241801_9801.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "どて焼",
+    "representativeFoodPrice": 320,
+    "representativeFoodSource": "https://www.tv-osaka.co.jp/ip4/tabi_smp/onair/spot_otona/1241801_9801.html",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "新今宮",
@@ -1958,7 +2394,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%AE%E3%82%93%E3%81%8D%E3%82%84%20%E6%96%B0%E4%BB%8A%E5%AE%AE%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-27.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "焼酎",
+    "representativeDrinkPrice": 390,
+    "representativeDrinkSource": "https://1000bero.net/restaurant-2377/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "まるごと玉ねぎ",
+    "representativeFoodPrice": 240,
+    "representativeFoodSource": "https://konekotoissho.blog.jp/archives/2220656.html",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "新今宮",
@@ -2013,7 +2457,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%85%AB%E7%A6%8F%E7%A5%9E%20%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "トリスのハイボール",
+    "representativeDrinkPrice": 200,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27071502/dtlmenu/photo/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ミックスホルモン",
+    "representativeFoodPrice": 500,
+    "representativeFoodSource": "https://hachifukujin.net/hachifukujin.html",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "新今宮",
@@ -2039,7 +2491,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%84%E3%81%BE%E3%81%A8%E5%B1%8B%201%E5%8F%B7%E5%BA%97%20%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": 490,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27052758/dtlrvwlst/?type=0",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "どて焼き",
+    "representativeFoodPrice": 300,
+    "representativeFoodSource": "https://www.mail.hotpepper.jp/strJ000455119/food/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "新今宮",
@@ -2066,7 +2526,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E8%A6%AA%E5%AD%90%E5%AF%BF%E3%81%97%20%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "まぐろ握り",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27071584/dtlrvwlst/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "酎ハイ",
+    "representativeDrinkPrice": 350,
+    "representativeDrinkSource": "https://1000bero.net/o_shinsekai_m/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "新今宮",
@@ -2093,7 +2561,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E8%A5%BF%E6%88%90%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E3%83%AC%E3%83%87%E3%82%A3%E3%82%B4%E3%83%BC%20%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": 550,
+    "representativeDrinkSource": "https://roborpa.com/kansai/store/si005/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ホルモン",
+    "representativeFoodPrice": 300,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27122809/dtlrvwlst/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "新今宮",
@@ -2120,7 +2596,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E6%B5%AA%E9%80%9F%E9%85%92%E5%A0%B4%20%E3%81%95%E3%81%88%E3%81%9A%E3%82%8A%E6%88%90%E3%82%8A%E5%B1%8B%20%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ポンチュー",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://retty.me/area/PRE27/ARE97/SUB9702/100001577697/62429349/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ツナサラダ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://retty.me/area/PRE27/ARE97/SUB9702/100001577697/62429349/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "新今宮",
@@ -2147,7 +2631,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%A8%E3%83%8E%E3%82%AD%E5%B1%8B%E9%85%92%E5%BA%97%20%E6%96%B0%E4%BB%8A%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270206/27004287/dtlmenu/photo/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "手作りポテサラ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270206/27004287/dtlmenu/photo/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "天王寺",
@@ -2174,7 +2666,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%B8%83%E6%B4%A5%E5%B1%8B%20Via%E3%81%82%E3%81%B9%E3%81%AEWalk%E5%BA%97%20%E5%A4%A9%E7%8E%8B%E5%AF%BA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-28.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://shoya-group.jp/jp/archives/2968",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "おでん",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://shoya-group.jp/jp/archives/2949",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "天王寺",
@@ -2201,7 +2701,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E5%91%91%E3%81%BF%20%E5%BA%B6%E6%B0%91%20%E3%81%82%E3%81%B9%E3%81%AE%E3%82%A2%E3%83%9D%E3%83%AD%E3%83%93%E3%83%AB%E5%BA%97%20%E5%A4%A9%E7%8E%8B%E5%AF%BA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-29.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": 300,
+    "representativeDrinkSource": "https://ameblo.jp/48uno/entry-12960800779.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "湯豆腐",
+    "representativeFoodPrice": 150,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270203/27154891/?cid=faq_access",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "天王寺",
@@ -2228,7 +2736,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%95%E3%81%8B%E3%81%A8%E3%81%91%20%E3%82%AD%E3%83%A5%E3%83%BC%E3%82%BA%20%E5%A4%A9%E7%8E%8B%E5%AF%BA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-30.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "赤星大瓶",
+    "representativeDrinkPrice": 477,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270203/27100181/dtlrvwlst/B415841692/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "鰯の刺身（骨せんべい付き）",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270203/27100181/dtlrvwlst/B415841692/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "天王寺",
@@ -2315,7 +2831,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E6%81%B5%E7%BE%8E%E5%AF%BF%E5%B1%8B%20%E5%A4%A9%E7%8E%8B%E5%AF%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "チューハイ",
+    "representativeDrinkPrice": 400,
+    "representativeDrinkSource": "https://1000bero.net/restaurant-2465/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "自家製厚揚げ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://1000bero.net/restaurant-2465/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "天王寺",
@@ -2342,7 +2866,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%83%92%E3%83%AD%E3%83%9E%E3%83%AB%20%E5%A4%A9%E7%8E%8B%E5%AF%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270203/27065175/dtlrvwlst/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "唐揚げ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270203/27065175/dtlrvwlst/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "天王寺",
@@ -2369,7 +2901,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%BB%96%E6%89%80%E9%85%92%20%E5%A4%A9%E7%8E%8B%E5%AF%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "W 山田錦45 瓶火入 純米無濾過原酒",
+    "representativeDrinkPrice": 430,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270203/27123970/dtlrvwlst/B511320002/?followee_only=false&switch_device_view=sp&type=0",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "肉豆腐",
+    "representativeFoodPrice": 380,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270203/27123970/dtlrvwlst/B511320002/?followee_only=false&switch_device_view=sp&type=0",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "寺田町",
@@ -2396,7 +2936,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E5%91%91%E3%81%BF%E5%87%A6%20%E5%AF%BA%E7%94%B0%E5%B1%8B%20%E5%AF%BA%E7%94%B0%E7%94%BA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-31.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": 500,
+    "representativeDrinkSource": "https://yamadera.blog.jp/archives/51866792.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "本マグロの中落",
+    "representativeFoodPrice": 450,
+    "representativeFoodSource": "https://yamadera.blog.jp/archives/51866792.html",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "寺田町",
@@ -2423,7 +2971,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%BE%E3%81%90%E3%82%8D%E5%95%8F%E5%B1%8B%20%E5%AF%BA%E7%94%B0%E7%94%BA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-32.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": 380,
+    "representativeDrinkSource": "https://map.yahoo.co.jp/v3/place/tAsb3Z4riQA/review/bVokH981Rt-ypa0Q_k60_A",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "本まぐろ脳天つくり",
+    "representativeFoodPrice": 250,
+    "representativeFoodSource": "https://map.yahoo.co.jp/v3/place/tAsb3Z4riQA/review/bVokH981Rt-ypa0Q_k60_A",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "寺田町",
@@ -2450,7 +3006,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%83%92%E3%83%80%E3%83%AA%E3%83%9E%E3%82%AD%20%E5%AF%BA%E7%94%B0%E7%94%BA%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-33.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://mamaoasis.net/54197.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "おばんざい",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://hamoni.jp/shop/kYnQaahf8hofad9I5qxt",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "寺田町",
@@ -2476,7 +3040,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%B3%A5%E5%B7%A5%E6%88%BF%20%E5%AF%BA%E7%94%B0%E7%94%BA%E9%A7%85%E5%89%8D%E5%BA%97%20%E5%AF%BA%E7%94%B0%E7%94%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeFood": "薩摩地鶏あぶり焼き",
+    "representativeFoodPrice": 780,
+    "representativeFoodSource": "https://torikoubou-teradachoekimaeten.com/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://torikoubou-teradachoekimaeten.com/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "寺田町",
@@ -2502,7 +3074,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%84%E3%81%8B%E7%84%BC%E5%89%A3%E5%90%89%20%E5%AF%BA%E7%94%B0%E7%94%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "エビスビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://note.com/potayan/n/n39c54d355c01?sub_rt=share_pb",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "いか焼ダブル",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://note.com/potayan/n/n39c54d355c01?sub_rt=share_pb",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "寺田町",
@@ -2529,7 +3109,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%85%92%E4%BA%95%E9%85%92%E7%B1%B3%E5%BA%97%20%E5%AF%BA%E7%94%B0%E7%94%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "瓶ビール（大）",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://retty.me/area/PRE27/ARE97/SUB9701/STAN3467/LCAT1/CAT103/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ねぎままぐろ串",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://retty.me/area/PRE27/ARE97/SUB9701/STAN3467/LCAT1/CAT103/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "寺田町",
@@ -2556,7 +3144,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%95%E3%81%8B%E3%81%A8%E3%82%82%E3%81%84%E3%81%95%E3%81%B0%20%E5%AF%BA%E7%94%B0%E7%94%BA%E5%BA%97%20%E5%AF%BA%E7%94%B0%E7%94%BA%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "おでん大根唐揚げ",
+    "representativeFoodPrice": 528,
+    "representativeFoodSource": "https://www.hotpepper.jp/strJ004558133",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270203/27154582/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "寺田町",
@@ -2617,7 +3213,11 @@
     "photoStatus": "未取得",
     "representativeFood": "焼き鳥盛り合わせ",
     "representativeFoodSource": "https://maruyoshiteradachouten.owst.jp/",
-    "representativeFoodPrice": 869
+    "representativeFoodPrice": 869,
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270203/27128534/?cid=faq_access&switch_device_view=sp",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "桃谷",
@@ -2644,7 +3244,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E8%BF%91%E6%B1%9F%E5%B1%8B%E4%BB%8A%E6%B4%A5%E9%85%92%E5%BA%97%20%E6%A1%83%E8%B0%B7%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-34.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "瓶ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270205/27089717/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "おでん",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://blog.livedoor.jp/ilovebeerwine/archives/79305070.html",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "桃谷",
@@ -2671,7 +3279,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E6%A1%83%E8%B0%B7%E6%B8%A9%E9%85%92%E5%A0%B4%20%E6%A1%83%E8%B0%B7%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-35.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": 380,
+    "representativeDrinkSource": "https://roborpa.com/kansai/store/mt001/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ポテトサラダ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270203/27088595/dtlmenu/photo/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "桃谷",
@@ -2698,7 +3314,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%B8%B2%E3%81%8B%E3%81%A4%20%E3%81%86%E3%81%8A%E3%81%A6%E3%82%8B%20%E6%A1%83%E8%B0%B7%E5%BA%97%20%E6%A1%83%E8%B0%B7%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-36.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270205/27072519/dtlrvwlst/B505643872/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "串カツ（1本80円〜）",
+    "representativeFoodPrice": 80,
+    "representativeFoodSource": "https://www.hotpepper.jp/strJ001005960/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "桃谷",
@@ -2725,7 +3349,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Stand%20Joy%27s%20%E6%A1%83%E8%B0%B7%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "イエーガーマイスター",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270203/27152779/dtlrvwlst/B522908911/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "だし巻き卵",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270203/27152779/dtlrvwlst/B522908911/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "桃谷",
@@ -2752,7 +3384,11 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%82%E3%82%82%E3%82%84%E3%82%93%20%E6%A1%83%E8%B0%B7%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "野菜カレー",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270203/27140050/dtlrvwlst/B497995658/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "桃谷",
@@ -2779,7 +3415,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E5%91%91%E3%81%BF%E5%87%A6empa%20%E6%A1%83%E8%B0%B7%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270203/27137711/?switch_device_view=sp",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ネギたっぷりたこ焼き",
+    "representativeFoodPrice": 500,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270203/27137711/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "桃谷",
@@ -2808,7 +3452,9 @@
     "photo": null,
     "photoStatus": "未取得",
     "representativeFood": "親鳥もも＆せせりのミックスバラ焼き",
-    "representativeFoodSource": "https://map.yahoo.co.jp/v3/place/Tq7872s1aHA/menu"
+    "representativeFoodSource": "https://map.yahoo.co.jp/v3/place/Tq7872s1aHA/menu",
+    "notice": "閉店情報あり（Yahoo!マップ）",
+    "noticeSource": "https://map.yahoo.co.jp/v3/place/Tq7872s1aHA"
   },
   {
     "station": "鶴橋",
@@ -2921,7 +3567,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E9%A3%B2%E3%81%BF%20%E5%BF%83%E5%A4%A9%20%E9%B6%B4%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "チューハイ（260円〜）",
+    "representativeDrinkPrice": 260,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270205/27112156/?switch_device_view=sp",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "寿司（2貫）",
+    "representativeFoodPrice": 230,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270205/27112156/dtlrvwlst/?trailing_slash=true&type=0",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "鶴橋",
@@ -3039,7 +3693,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%A4%A7%E8%A1%86%E9%85%92%E5%A0%B4%20%E3%82%BF%E3%83%A0%E3%83%A4%20%E7%8E%89%E9%80%A0%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-40.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270204/27106251/dtlmenu/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "平目のポワレ 白ワインソース",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270204/27106251/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "玉造",
@@ -3066,7 +3728,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E5%90%9E%E3%81%BF%E5%87%A6%20%E4%BA%8C%E4%BB%A3%E7%9B%AE%E3%81%82%E3%81%8B%E3%82%8A%20%E7%8E%89%E9%80%A0%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-41.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270204/27136764/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "おでん",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270204/27136764/dtlrvwlst/B477208770/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "玉造",
@@ -3093,7 +3763,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E6%96%B0%E9%A3%9F%E5%A0%82%E3%81%BC%E3%82%93%20%E7%8E%89%E9%80%A0%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-42.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "ぼんのポテサラ",
+    "representativeFoodPrice": 638,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270204/27155140/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "焼酎",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270204/27155140/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "玉造",
@@ -3119,7 +3797,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%B3%E3%83%88%E3%83%8E%E3%83%8F%20%E7%8E%89%E9%80%A0%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "十四代 槽垂れ 純米吟醸",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270204/27112335/dtlrvwlst/?trailing_slash=true&type=0",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "鰊のきりこみ",
+    "representativeFoodPrice": 580,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270204/27112335/dtlrvwlst/?trailing_slash=true&type=0",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "玉造",
@@ -3145,7 +3831,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E5%91%91%20%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3%E6%97%A5%E5%92%8C%20%E7%8E%89%E9%80%A0%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "いいちこお湯割り",
+    "representativeDrinkPrice": 300,
+    "representativeDrinkSource": "https://tabelog.com/keywords/%E3%81%84%E3%81%84%E3%81%A1%E3%81%93/osaka/A2701/A270204/kwdLst/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "豚ハラミ",
+    "representativeFoodPrice": 300,
+    "representativeFoodSource": "https://tabelog.com/keywords/%E3%81%84%E3%81%84%E3%81%A1%E3%81%93/osaka/A2701/A270204/kwdLst/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "玉造",
@@ -3172,7 +3866,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E6%9D%89%E6%9C%AC%E9%85%92%E5%BA%97%20%E7%8E%89%E9%80%A0%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "赤星大瓶",
+    "representativeDrinkPrice": 450,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270204/27135833/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "もずくとろろ",
+    "representativeFoodPrice": 250,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270204/27135833/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "玉造",
@@ -3199,7 +3901,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%89AWA-WA%20%E7%8E%89%E9%80%A0%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "サッポロ赤星大瓶",
+    "representativeDrinkPrice": 880,
+    "representativeDrinkSource": "https://trilltrill.jp/articles/5009838",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "手作り一口餃子（5個）",
+    "representativeFoodPrice": 550,
+    "representativeFoodSource": "https://ameblo.jp/lisaxkansai/entry-12938059561.html",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "玉造",
@@ -3226,7 +3936,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E5%91%91%E9%85%92%E5%A0%B4%20%E9%89%84%E9%A6%AC%2794%20%E7%8E%89%E9%80%A0%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "瓶ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270204/27122252/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "春巻き",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270204/27122252/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "玉造",
@@ -3314,7 +4032,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%85%92%E3%81%A8%E6%96%99%E7%90%86%20%E3%82%86%E3%81%B6%E3%81%AD%20%E6%A3%AE%E3%83%8E%E5%AE%AE%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-44.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ナチュールワイン",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://retty.me/area/PRE27/ARE90/SUB61903/100001767073/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ローストビーフ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270201/27142144/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "森ノ宮",
@@ -3341,7 +4067,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%82%AD%E7%81%AB%E7%84%BC%E9%B3%A5%20%E3%81%9F%E3%81%91%E8%97%8F%20%E6%A3%AE%E3%83%8E%E5%AE%AE%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-45.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://higashinari-ikuno.goguynet.jp/2024/01/03/takezo/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "笹身のユッケ",
+    "representativeFoodPrice": 550,
+    "representativeFoodSource": "https://www.hotpepper.jp/strJ003784401/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "森ノ宮",
@@ -3367,7 +4101,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%A4%A2%E5%AE%B6%20%E6%A3%AE%E3%83%8E%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://www.walkerplus.com/trend/matome/article/140239/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "お造り",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://www.walkerplus.com/trend/matome/article/140239/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "森ノ宮",
@@ -3393,7 +4135,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E5%90%9E%E3%81%BF%E3%83%A2%E3%83%AA%E3%83%8E%E3%83%9F%E3%83%A4%20%E6%A3%AE%E3%83%8E%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": 450,
+    "representativeDrinkSource": "https://roborpa.com/kansai/store/mn004/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "炙り〆サバガリ海苔巻き",
+    "representativeFoodPrice": 550,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270204/27140005/dtlrvwlst/B521309164/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "森ノ宮",
@@ -3420,7 +4170,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E5%90%9E%E3%81%BF%20%E3%81%95%E3%81%8B%E3%82%82%E3%81%A8%20%E6%A3%AE%E3%83%8E%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "お造り2種盛り",
+    "representativeFoodPrice": 500,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270107/27136056/dtlrvwlst/B464717977/?type=0",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "角ハイボール",
+    "representativeDrinkPrice": 350,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270107/27136056/dtlrvwlst/B464717977/?type=0",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "森ノ宮",
@@ -3447,7 +4205,11 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E5%91%91%E3%81%BF%20%E9%85%92%E3%83%8E%E5%AE%AE%E3%80%82%20%E6%A3%AE%E3%83%8E%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "レモンサワー（最初の1杯）",
+    "representativeDrinkPrice": 110,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270107/27143872/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "森ノ宮",
@@ -3474,7 +4236,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E6%A3%AE%E3%83%8E%E5%AE%AE%E5%BF%9C%E6%8F%B4%E9%85%92%E5%A0%B4%20%E8%8F%9C%E8%94%B5%20%E6%A3%AE%E3%83%8E%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ザ・プレミアム・モルツ 生",
+    "representativeDrinkPrice": 209,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270107/27008611/dtlmenu/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "パリパリ羽根つき餃子",
+    "representativeFoodPrice": 638,
+    "representativeFoodSource": "https://map.yahoo.co.jp/v3/place/9CzgZzhNmHI/menu",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "森ノ宮",
@@ -3501,7 +4271,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=MORINOMIYA%E9%85%92%E5%A0%B4%20%E3%81%88%E3%81%B3%E3%81%99%20%E6%A3%AE%E3%83%8E%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ジムハイボール",
+    "representativeDrinkPrice": 420,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270107/27026479/dtlrvwlst/B499345469/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "いぶりがっこチーズ和え",
+    "representativeFoodPrice": 480,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270107/27026479/?cid=faq_access",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大阪城公園",
@@ -3561,7 +4339,11 @@
     "photo": "photos/shop-47.jpg",
     "photoStatus": "未取得",
     "representativeFood": "ごろごろ野菜とミックスビーンズの焼そば",
-    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270107/27099153/dtlmenu/"
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270107/27099153/dtlmenu/",
+    "representativeDrink": "瓶ビール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270107/27099153/dtlrvwlst/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "大阪城公園",
@@ -3588,7 +4370,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=goodspoon%20%E3%82%B8%E3%83%A7%E3%83%BC%E3%83%86%E3%83%A9%E3%82%B9%E5%A4%A7%E9%98%AA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-48.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "グラスワイン（赤）",
+    "representativeDrinkPrice": 640,
+    "representativeDrinkSource": "https://www.hotpepper.jp/strJ001203486/drink/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "goodspoonプレート前菜10種盛り",
+    "representativeFoodPrice": 1980,
+    "representativeFoodSource": "https://www.hotpepper.jp/strJ001203486/food/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大阪城公園",
@@ -3644,7 +4434,11 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%8A%E9%85%92%E3%81%AE%E7%BE%8E%E8%A1%93%E9%A4%A8%20JO-TERRACE%20OSAKA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ハイボール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://osakeno-museum.com/jo-terraceosaka/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "大阪城公園",
@@ -3671,7 +4465,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=Italian%20Dining%20NATURA%20%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "特製パイッツァ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://kasikiru.com/detail/758/plan/2809",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": 700,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270107/27099157/dtlmenu/drink/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "大阪城公園",
@@ -3698,7 +4500,11 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%A6%BB%E5%AE%B6%E6%88%BF%20%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "チヂミ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://www.saikabo.com/restaurant/osakajo/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "大阪城公園",
@@ -3725,7 +4531,11 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%95%E3%81%A1%E7%A6%8F%E3%82%84%20JO-TERRACE%20OSAKA%E5%BA%97%20%E5%A4%A7%E9%98%AA%E5%9F%8E%E5%85%AC%E5%9C%92%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "たっぷり野菜の和風おろしハンバーグ定食",
+    "representativeFoodPrice": 980,
+    "representativeFoodSource": "https://map.yahoo.co.jp/v3/place/ilCyw6sjXVA/menu",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "京橋",
@@ -3809,7 +4619,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%AB%8B%E3%81%A1%E9%A3%B2%E3%81%BF%20%E3%81%84%E3%81%AA%E3%81%9B%E3%82%84%20%E4%BA%AC%E6%A9%8B%E5%BA%97%20%E4%BA%AC%E6%A9%8B%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-51.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "生ビール",
+    "representativeDrinkPrice": 350,
+    "representativeDrinkSource": "https://11ch.eonet.jp/program/sakaba/04563.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "海老フライ",
+    "representativeFoodPrice": 250,
+    "representativeFoodSource": "https://11ch.eonet.jp/program/sakaba/04563.html",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "京橋",
@@ -3835,7 +4653,15 @@
     "photoCredit": null,
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=STAND%20TARO%20%E4%BA%AC%E6%A9%8B%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%A4%96%E8%A6%B3",
-    "photoStatus": null
+    "photoStatus": null,
+    "representativeDrink": "生搾りレモン酎ハイ",
+    "representativeDrinkPrice": 480,
+    "representativeDrinkSource": "https://note.com/risa_food_travel/n/n2af731cb4dc3",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ムール貝の白ワイン煮",
+    "representativeFoodPrice": 880,
+    "representativeFoodSource": "https://note.com/risa_food_travel/n/n2af731cb4dc3",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "京橋",
@@ -3982,7 +4808,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%B8%AD%E8%8F%AF%E6%96%99%E7%90%86%20%E5%A4%A7%E7%8E%8B%20%E6%A1%9C%E3%83%8E%E5%AE%AE%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-52.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "ドラゴンハイボール",
+    "representativeDrinkPrice": 500,
+    "representativeDrinkSource": "https://yamadera.blog.jp/archives/51652833.html",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "餃子",
+    "representativeFoodPrice": 400,
+    "representativeFoodSource": "https://retty.me/area/PRE27/ARE616/SUB61601/STAN3460/LCAT14/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "桜ノ宮",
@@ -4009,7 +4843,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E7%82%AD%E7%84%BC%E3%81%8D%20%E9%B6%8F%E6%98%87%20%E6%A1%9C%E3%83%8E%E5%AE%AE%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-53.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "大山どりのたたき",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://www.enjoytokyo.jp/spot/g_kef0000/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270304/27137145/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "桜ノ宮",
@@ -4036,7 +4878,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E9%A3%9F%E4%BA%8B%E9%A3%B2%E5%87%A6%20%E8%8F%9C%20%E6%A1%9C%E3%83%8E%E5%AE%AE%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-54.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "串カツ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://www.hotpepper.jp/strJ001283118/drink/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "二階堂（麦焼酎）",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://www.mail.hotpepper.jp/strJ001283118/drink/",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "桜ノ宮",
@@ -4063,7 +4913,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%81%A1%E3%81%A9%E3%82%8A%E5%B0%8F%E7%9A%BF%E5%BA%97%20%E6%A1%9C%E3%83%8E%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeFood": "塩麹仕込み鶏唐揚げ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270304/27153709/dtlmenu/",
+    "representativeFoodChecked": "2026-12-31",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270304/27153709/?switch_device_view=sp",
+    "representativeDrinkChecked": "2026-12-31"
   },
   {
     "station": "桜ノ宮",
@@ -4117,7 +4975,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E5%B1%85%E9%85%92%E5%B1%8B%20%E5%BC%81%E5%BD%93%E5%B1%8B%20%E6%A1%9C%E3%83%8E%E5%AE%AE%E9%A7%85%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": null,
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "日本酒",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270107/27128661/dtlmenu/photo/",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "だし巻き",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270107/27128661/dtlmap/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "桜ノ宮",
@@ -4171,7 +5037,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E3%82%82%E3%81%A4%E7%84%BC%E3%81%8D%E7%8B%AC%E6%AD%A9%20%E5%A4%A9%E6%BA%80%E5%BA%97%20%E5%A4%A9%E6%BA%80%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-55.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "天羽ハイボール",
+    "representativeDrinkPrice": null,
+    "representativeDrinkSource": "https://tabelog.com/osaka/A2701/A270103/27088273/dtlrvwlst/B504928671/?photo_count_per_review=1&smp=1&use_type=0",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "ハラミタレ",
+    "representativeFoodPrice": null,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270103/27088273/dtlrvwlst/B504928671/?photo_count_per_review=1&smp=1&use_type=0",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "天満",
@@ -4198,7 +5072,15 @@
     "photoLicense": null,
     "photoSearch": "https://www.google.com/search?tbm=isch&q=%E4%B8%AD%E3%83%88%E3%83%AD%E3%81%A8%E8%B1%9A%E8%B6%B3%20%E5%A4%A9%E6%BA%80%20%E5%A4%A7%E9%98%AA%20%E5%BA%97%E9%A0%AD%20%E5%A4%96%E8%A6%B3",
     "photo": "photos/shop-56.jpg",
-    "photoStatus": "未取得"
+    "photoStatus": "未取得",
+    "representativeDrink": "トリスハイボール",
+    "representativeDrinkPrice": 219,
+    "representativeDrinkSource": "https://www.magokorokomete302.com/entry/2025/05/31/070032",
+    "representativeDrinkChecked": "2026-12-31",
+    "representativeFood": "本まぐろ大トロにぎり（一貫）",
+    "representativeFoodPrice": 399,
+    "representativeFoodSource": "https://tabelog.com/osaka/A2701/A270103/27134839/dtlrvwlst/B522427878/",
+    "representativeFoodChecked": "2026-12-31"
   },
   {
     "station": "天満",

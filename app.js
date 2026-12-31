@@ -53,13 +53,13 @@ function render(){
  const icon=(kind)=>kind==="drink"?`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h12v15H5zM17 8h3v7h-3M8 9v7m4-7v7M4 5V3h14v2"/></svg>`:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M16 3v10h4V3c-3 0-4 5-4 10m4 0v8"/></svg>`;
  const row=(kind,item)=>{if(!item)return "";const label=(item.low?"最安候補の":"代表")+(kind==="drink"?"ドリンク":"料理");return `<div class="ln-menu-row"><span class="ln-menu-icon">${icon(kind)}</span><div class="ln-menu-name"><small>${label}</small><strong>${esc(item.name)}</strong></div>${numeric(item.price)?`<strong class="ln-menu-price">${yen(item.price)}</strong>`:""}</div>`;};
  const menuLinks=[drink?link(drink.source,"ドリンク出典"):"",food?link(food.source,"料理出典"):""].filter(Boolean);
- const priceNote=(drink&&numeric(drink.price)||food&&numeric(food.price))?`<p class="ln-price-note">掲載時点の参考価格${x.priceCondition?`<br>${esc(x.priceCondition)}`:""}</p>`:"";
+ const priceNote=(drink&&numeric(drink.price)||food&&numeric(food.price))?`<p class="ln-price-note">参考価格（税区分・提供条件は出典を確認）${x.priceCondition?`<br>${esc(x.priceCondition)}`:""}</p>`:"";
  const menu=(drink||food)?`<div class="ln-menu-box"><div class="ln-menu-heading">MENU <span>最安候補・代表メニュー</span></div>${row("drink",drink)}${row("food",food)}${subtotal!==null?`<div class="ln-menu-total"><span>1杯＋1品<small>席料別・参考額</small></span><strong>${yen(subtotal)}</strong></div>`:""}${numeric(x.fee)?`<p class="ln-fee">席料・お通し：${yen(x.fee)}（参考）${total!==null?` ／ 席料込み ${yen(total)}`:""}</p>`:""}${priceNote}<div class="ln-menu-links">${[...new Set(menuLinks)].join("")}</div></div>`:"";
  const photo=/^photos\/shop-\d{3}\.jpg$/.test(x.photoPath||"") && x.photoLicense;
  return `<article class="shop-card">
  <div class="card-top"><span class="station-tag">${esc(x.station)}駅</span><button class="fav ${fav?"on":""}" data-fav="${esc(x.name)}" aria-label="お気に入り">${fav?"♥":"♡"}</button></div>
  ${photo?`<div class="store-photo" hidden><img loading="lazy" src="${esc(x.photoPath)}" alt="${esc(x.name)}の店頭" onload="this.parentElement.hidden=false;this.parentElement.classList.add('has-photo')" onerror="this.parentElement.remove()"></div>`:""}
- <div class="card-body"><div class="genre">${esc(x.genre)}</div><h3>${esc(x.name)}</h3>
+ <div class="card-body"><div class="genre">${esc(x.genre)}</div><h3>${esc(x.name)}</h3>${known(x.notice)?`<p class="ln-venue-notice">${esc(x.notice)} ${link(x.noticeSource,"出典")}</p>`:""}
  ${meta?`<div class="meta">${meta}</div>`:""}
  ${menu}
  <div class="card-actions"><a href="${menuSearch}" target="_blank" rel="noopener noreferrer">メニュー情報 ↗</a><a href="${map}" target="_blank" rel="noopener">MAP ↗</a><a href="${search}" target="_blank" rel="noopener">店舗情報 ↗</a>${source}${link(x.walkSource,"徒歩出典")}${link(x.photoSearch,"外観写真")}${photo&&x.photoCredit?`<small>写真：${esc(x.photoCredit)} ${link(x.photoSource,"出典")}</small>`:""}</div>
@@ -68,7 +68,7 @@ function render(){
 }
 function setStation(s){activeStation=s;stationSelect.value=s;renderStations();$$("[data-station]").forEach(b=>b.classList.toggle("active",b.dataset.station===s));render();}
 renderStations(); count.textContent="店舗データを読み込み中…";
-fetch("./shops.json", {cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(data=>{if(!Array.isArray(data))throw Error("invalid data");shops=data;$("#spinWheel").disabled=false;genreOptions=["すべて",...new Set(shops.map(x=>x.genre))];$("#genreSelect").innerHTML=genreOptions.map(g=>`<option>${esc(g)}</option>`).join("");$("#shopTotal").textContent=shops.length;$("#candidateTotal").textContent=`${shops.length} CANDIDATE SPOTS`;render();}).catch(()=>{count.textContent="読み込みエラー";cards.textContent="shops.json を読み込めません。GitHub上に4ファイルが揃っているか確認してください。";});
+fetch("./shops.json?v=20261231-menu3", {cache:"no-cache"}).then(r=>{if(!r.ok)throw Error(r.status);return r.json();}).then(data=>{if(!Array.isArray(data))throw Error("invalid data");shops=data;$("#spinWheel").disabled=false;genreOptions=["すべて",...new Set(shops.map(x=>x.genre))];$("#genreSelect").innerHTML=genreOptions.map(g=>`<option>${esc(g)}</option>`).join("");$("#shopTotal").textContent=shops.length;$("#candidateTotal").textContent=`${shops.length} CANDIDATE SPOTS`;render();}).catch(()=>{count.textContent="読み込みエラー";cards.textContent="shops.json を読み込めません。GitHub上に4ファイルが揃っているか確認してください。";});
 stationNav.addEventListener("click",e=>{const b=e.target.closest("[data-station]");if(b)setStation(b.dataset.station);});
 stationSelect.addEventListener("change",e=>setStation(e.target.value));
 $("#searchInput").addEventListener("input",e=>{query=e.target.value;render();});

@@ -15,3 +15,5 @@
 
 /* Blank prices use no extra placeholder; empty link rows take no space. */
 .ln-menu-links:empty{display:none}.ln-menu-row:not(:has(.ln-menu-price)){grid-template-columns:28px minmax(0,1fr)}
+
+.ln-venue-notice{font-size:.78rem;line-height:1.5;color:#985322;background:#fff3dd;border-radius:6px;padding:.45rem .6rem;margin:.5rem 0}.ln-venue-notice a{color:inherit;text-decoration:underline}
